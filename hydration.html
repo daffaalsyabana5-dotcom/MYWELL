@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f6f0">
+    <meta name="description" content="MYWELL Hydration — Pantau konsumsi air harian dan bangun kebiasaan hidrasi yang lebih baik.">
+
+    <title>Hydration — MYWELL</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/hydration.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- DESKTOP SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <!-- BRAND -->
+        <a href="index.html" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="leaf"></i>
+            </span>
+            <span>mywell<span class="brand-dot">.</span></span>
+        </a>
+
+        <!-- WORKSPACE NAVIGATION -->
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="nav-menu" aria-label="Workspace navigation">
+
+            <a href="index.html" class="nav-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Overview</span>
+            </a>
+
+            <a href="nutrition.html" class="nav-link">
+                <i data-lucide="apple"></i>
+                <span>Nutrition</span>
+            </a>
+
+            <a href="hydration.html" class="nav-link active" aria-current="page">
+                <i data-lucide="droplets"></i>
+                <span>Hydration</span>
+            </a>
+
+            <a href="sleep.html" class="nav-link">
+                <i data-lucide="moon"></i>
+                <span>Sleep</span>
+            </a>
+
+            <a href="activity.html" class="nav-link">
+                <i data-lucide="activity"></i>
+                <span>Activity</span>
+            </a>
+
+            <a href="mindfulness.html" class="nav-link">
+                <i data-lucide="brain"></i>
+                <span>Mindfulness</span>
+            </a>
+
+        </nav>
+
+        <!-- INTELLIGENCE NAVIGATION -->
+        <div class="sidebar-label intelligence-label">INTELLIGENCE</div>
+
+        <nav class="nav-menu" aria-label="Intelligence navigation">
+
+            <a href="companion.html" class="nav-link">
+                <i data-lucide="sparkles"></i>
+                <span>AI Companion</span>
+                <span class="new-tag">AI</span>
+            </a>
+
+            <a href="insights.html" class="nav-link">
+                <i data-lucide="chart-no-axes-combined"></i>
+                <span>Weekly Insights</span>
+            </a>
+
+        </nav>
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+
+            <a href="about.html" class="nav-link">
+                <i data-lucide="info"></i>
+                <span>About MYWELL</span>
+            </a>
+
+            <div class="sidebar-profile">
+                <div class="avatar">A</div>
+
+                <div class="profile-info">
+                    <strong>My Profile</strong>
+                    <span>Personal wellness</span>
+                </div>
+
+                <i data-lucide="more-horizontal"></i>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <!-- MOBILE BRAND -->
+            <div class="mobile-brand">
+                <span class="brand-icon">
+                    <i data-lucide="leaf"></i>
+                </span>
+
+                <strong>mywell<span class="brand-dot">.</span></strong>
+            </div>
+
+            <!-- BREADCRUMB -->
+            <div class="breadcrumb">
+                Workspace
+                <i data-lucide="chevron-right"></i>
+                Hydration
+            </div>
+
+            <!-- TOPBAR ACTIONS -->
+            <div class="topbar-actions">
+
+                <div class="date-display">
+                    <i data-lucide="calendar-days"></i>
+                    <span id="current-date">Today</span>
+                </div>
+
+                <button
+                    class="icon-button notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                    title="Notifications"
+                >
+                    <i data-lucide="bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-avatar" aria-label="Profile avatar">A</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- HYDRATION CONTENT -->
+        <div class="hydration-container">
+
+            <!-- PAGE HEADING -->
+            <section class="hydration-heading">
+
+                <div>
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        YOUR DAILY WELLNESS
+                    </div>
+
+                    <h1>Stay <span>Hydrated.</span></h1>
+
+                    <p>
+                        Tubuh lo butuh air untuk tetap bekerja dengan optimal.
+                        Yuk, jaga asupan air hari ini.
+                    </p>
+                </div>
+
+                <div class="hydration-date">
+                    <span>YOUR WELLNESS JOURNEY</span>
+                    <strong id="hydration-date">Today</strong>
+                </div>
+
+            </section>
+
+
+            <!-- WATER OVERVIEW -->
+            <section class="water-overview">
+
+                <div class="water-overview-content">
+
+                    <div class="water-overview-heading">
+
+                        <div>
+                            <span class="water-eyebrow">YOUR DAILY INTAKE</span>
+                            <h2>Water Tracker</h2>
+                        </div>
+
+                        <div class="water-status">
+                            <span class="status-dot"></span>
+                            <span id="water-status">In progress</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="water-progress-layout">
+
+                        <!-- WATER GLASS -->
+                        <div class="water-visual">
+
+                            <div
+                                class="water-glass"
+                                role="img"
+                                aria-label="Visual representation of daily water intake"
+                            >
+
+                                <div class="glass-shine"></div>
+
+                                <div class="water-fill" id="water-fill">
+                                    <div class="water-wave wave-one"></div>
+                                    <div class="water-wave wave-two"></div>
+                                </div>
+
+                                <div class="glass-percentage" id="water-percentage">
+                                    0%
+                                </div>
+
+                            </div>
+
+                            <span class="glass-caption">
+                                DAILY PROGRESS
+                            </span>
+
+                        </div>
+
+
+                        <!-- WATER STATISTICS -->
+                        <div class="water-statistics">
+
+                            <div class="water-total">
+                                <span>You've consumed</span>
+
+                                <div>
+                                    <strong id="water-consumed">0</strong>
+                                    <span>ml</span>
+                                </div>
+
+                                <p>
+                                    Keep drinking, you're doing great.
+                                </p>
+                            </div>
+
+
+                            <div class="water-stat-divider"></div>
+
+
+                            <div class="water-stats-grid">
+
+                                <div class="water-stat-item">
+                                    <span>Daily Goal</span>
+                                    <strong id="water-goal-display">2,000 ml</strong>
+                                </div>
+
+                                <div class="water-stat-item">
+                                    <span>Remaining</span>
+                                    <strong id="water-remaining">2,000 ml</strong>
+                                </div>
+
+                            </div>
+
+
+                            <div
+                                class="water-progress-track"
+                                role="progressbar"
+                                aria-label="Daily water intake progress"
+                                aria-valuemin="0"
+                                aria-valuemax="100"
+                                aria-valuenow="0"
+                            >
+                                <div id="water-progress-bar"></div>
+                            </div>
+
+                            <div class="water-progress-caption">
+                                <span>0 ml</span>
+                                <span id="water-progress-label">0% completed</span>
+                                <span id="water-progress-goal">2,000 ml</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DECORATION -->
+                <div class="water-decoration" aria-hidden="true">
+                    <div class="water-orbit orbit-one"></div>
+                    <div class="water-orbit orbit-two"></div>
+                    <div class="water-orbit orbit-three"></div>
+                    <i data-lucide="droplet"></i>
+                </div>
+
+            </section>
+
+
+            <!-- TRACKING LAYOUT -->
+            <section class="hydration-layout">
+
+
+                <!-- QUICK ADD -->
+                <div class="hydration-panel quick-add-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <span class="section-kicker">TRACK YOUR INTAKE</span>
+                            <h2>Quick Add</h2>
+                        </div>
+
+                        <div class="hydration-panel-icon">
+                            <i data-lucide="plus"></i>
+                        </div>
+
+                    </div>
+
+                    <p class="panel-description">
+                        Pilih jumlah air yang baru saja lo minum.
+                    </p>
+
+
+                    <div class="quick-water-grid">
+
+                        <button class="water-option" type="button" data-amount="150">
+                            <div class="water-option-icon">
+                                <i data-lucide="glass-water"></i>
+                            </div>
+                            <strong>150 ml</strong>
+                            <span>Small glass</span>
+                        </button>
+
+                        <button class="water-option" type="button" data-amount="250">
+                            <div class="water-option-icon">
+                                <i data-lucide="glass-water"></i>
+                            </div>
+                            <strong>250 ml</strong>
+                            <span>Regular glass</span>
+                        </button>
+
+                        <button class="water-option" type="button" data-amount="350">
+                            <div class="water-option-icon">
+                                <i data-lucide="bottle-water"></i>
+                            </div>
+                            <strong>350 ml</strong>
+                            <span>Medium bottle</span>
+                        </button>
+
+                        <button class="water-option" type="button" data-amount="500">
+                            <div class="water-option-icon">
+                                <i data-lucide="bottle-water"></i>
+                            </div>
+                            <strong>500 ml</strong>
+                            <span>Large bottle</span>
+                        </button>
+
+                    </div>
+
+
+                    <!-- CUSTOM AMOUNT -->
+                    <div class="custom-water">
+
+                        <div class="custom-water-heading">
+                            <strong>Custom Amount</strong>
+                            <span>Enter manually</span>
+                        </div>
+
+                        <form id="water-form">
+
+                            <div class="custom-water-input">
+                                <input
+                                    type="number"
+                                    id="custom-water-amount"
+                                    min="1"
+                                    max="10000"
+                                    placeholder="Enter amount"
+                                    required
+                                >
+
+                                <span>ml</span>
+                            </div>
+
+                            <button type="submit" class="add-water-button">
+                                <i data-lucide="plus"></i>
+                                Add Water
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DAILY GOAL -->
+                <div class="hydration-panel goal-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <span class="section-kicker">YOUR DAILY TARGET</span>
+                            <h2>Daily Goal</h2>
+                        </div>
+
+                        <div class="hydration-panel-icon goal-icon">
+                            <i data-lucide="target"></i>
+                        </div>
+
+                    </div>
+
+                    <p class="panel-description">
+                        Tentukan target konsumsi air harian yang ingin lo capai.
+                    </p>
+
+
+                    <div class="goal-display">
+
+                        <div class="goal-circle">
+                            <div class="goal-circle-inner">
+                                <strong id="goal-value">2,000</strong>
+                                <span>ML / DAY</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <form id="goal-form" class="goal-form">
+
+                        <label for="water-goal-input">
+                            Set your daily goal
+                        </label>
+
+                        <div class="goal-input-wrapper">
+
+                            <input
+                                type="number"
+                                id="water-goal-input"
+                                min="250"
+                                max="10000"
+                                step="50"
+                                value="2000"
+                                required
+                            >
+
+                            <span>ml</span>
+
+                        </div>
+
+                        <button type="submit" class="save-goal-button">
+                            <i data-lucide="check"></i>
+                            Update Goal
+                        </button>
+
+                    </form>
+
+
+                    <div class="goal-note">
+                        <i data-lucide="info"></i>
+                        <p>
+                            Kebutuhan cairan setiap orang berbeda.
+                            Gunakan target ini sebagai pengingat, bukan aturan medis.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- WATER HISTORY -->
+            <section class="hydration-panel water-history-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="section-kicker">YOUR DAILY RECORD</span>
+                        <h2>Water History</h2>
+                    </div>
+
+                    <div class="history-count" id="water-count">
+                        0 entries
+                    </div>
+
+                </div>
+
+
+                <div class="water-history-list" id="water-history">
+
+                    <div class="water-empty-state">
+
+                        <div class="water-empty-icon">
+                            <i data-lucide="droplet"></i>
+                        </div>
+
+                        <strong>No water intake recorded</strong>
+
+                        <p>
+                            Your hydration history will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- HYDRATION TIP -->
+            <section class="hydration-tip">
+
+                <div class="tip-icon">
+                    <i data-lucide="lightbulb"></i>
+                </div>
+
+                <div>
+                    <strong>A little reminder</strong>
+
+                    <p>
+                        Jangan tunggu sampai merasa haus untuk minum.
+                        Biasakan minum secara berkala sepanjang hari
+                        dan sesuaikan dengan aktivitas serta kondisi tubuh.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="hydration-footer">
+
+                <span>
+                    © 2026 MYWELL. Your health, your rhythm.
+                </span>
+
+                <span>
+                    Dibangun untuk hidup yang lebih sehat
+                    <i data-lucide="heart"></i>
+                </span>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- MOBILE BOTTOM NAVIGATION -->
+<nav class="mobile-nav" aria-label="Mobile navigation">
+
+    <a href="index.html" class="mobile-nav-link">
+        <i data-lucide="layout-dashboard"></i>
+        <span>Home</span>
+    </a>
+
+    <a href="nutrition.html" class="mobile-nav-link">
+        <i data-lucide="apple"></i>
+        <span>Nutrition</span>
+    </a>
+
+    <a href="hydration.html" class="mobile-nav-link active" aria-current="page">
+        <i data-lucide="droplets"></i>
+        <span>Water</span>
+    </a>
+
+    <a href="activity.html" class="mobile-nav-link">
+        <i data-lucide="activity"></i>
+        <span>Activity</span>
+    </a>
+
+    <a href="companion.html" class="mobile-nav-link">
+        <i data-lucide="sparkles"></i>
+        <span>AI</span>
+    </a>
+
+</nav>
+
+
+<!-- SCRIPTS -->
+<script src="assets/js/app.js"></script>
+<script src="assets/js/hydration.js"></script>
+
+</body>
+</html>

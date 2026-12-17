@@ -1,0 +1,1769 @@
+/* =========================================
+   MYWELL — MINDFULNESS
+   Matched to mindfulness.html
+========================================= */
+
+:root {
+    --mind-accent: #8980b1;
+    --mind-accent-dark: #6e6598;
+    --mind-accent-light: #eeeaf6;
+    --mind-sage: #91aa96;
+    --mind-blue: #9eafc2;
+    --mind-peach: #d9ad94;
+}
+
+/* =========================================
+   PAGE BASE
+========================================= */
+
+.mindfulness-container,
+.mindfulness-container * {
+    box-sizing: border-box;
+}
+
+.mindfulness-container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 32px 38px 40px;
+    color: var(--text);
+}
+
+.mindfulness-container button,
+.mindfulness-container input,
+.mindfulness-container textarea {
+    font-family: var(--font);
+}
+
+.mindfulness-container button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.mindfulness-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 27px;
+}
+
+.mindfulness-heading > div:first-child {
+    min-width: 0;
+}
+
+.mindfulness-heading h1 {
+    margin: 9px 0 9px;
+    color: var(--text);
+    font-family: var(--heading);
+    font-size: clamp(27px, 3vw, 34px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+}
+
+.mindfulness-heading h1 span {
+    color: var(--mind-accent-dark);
+}
+
+.mindfulness-heading p {
+    max-width: 560px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.mindfulness-date {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    flex-shrink: 0;
+    padding: 12px 16px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+}
+
+.mindfulness-date span {
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.mindfulness-date strong {
+    color: var(--text);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.mindfulness-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    min-height: 275px;
+    margin-bottom: 25px;
+    padding: 38px 45px;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid rgba(137, 128, 177, .12);
+    border-radius: 22px;
+    background:
+        radial-gradient(
+            circle at 80% 15%,
+            rgba(255,255,255,.8),
+            transparent 30%
+        ),
+        linear-gradient(
+            115deg,
+            #e9e4f2 0%,
+            #e9ebf0 52%,
+            #e4eee5 100%
+        );
+}
+
+.mindfulness-hero::before,
+.mindfulness-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border: 1px solid rgba(110, 101, 152, .15);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.mindfulness-hero::before {
+    width: 370px;
+    height: 370px;
+    top: -225px;
+    right: 7%;
+}
+
+.mindfulness-hero::after {
+    width: 290px;
+    height: 290px;
+    right: 12%;
+    bottom: -215px;
+}
+
+.mindfulness-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 550px;
+}
+
+.mindfulness-hero-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 17px;
+    color: var(--mind-accent-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.mindfulness-hero h2 {
+    margin: 0 0 13px;
+    color: #354239;
+    font-family: var(--heading);
+    font-size: clamp(30px, 3.5vw, 42px);
+    font-weight: 800;
+    letter-spacing: -1.8px;
+    line-height: 1.16;
+}
+
+.mindfulness-hero h2 span {
+    color: var(--mind-accent-dark);
+}
+
+.mindfulness-hero-content > p {
+    max-width: 430px;
+    margin-bottom: 20px;
+    color: #69766e;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.mindfulness-hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 16px;
+    border: 1px solid rgba(110, 101, 152, .2);
+    border-radius: 10px;
+    background: rgba(255,255,255,.68);
+    color: var(--mind-accent-dark);
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+.mindfulness-hero-button:hover {
+    transform: translateY(-2px);
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(80, 70, 120, .08);
+}
+
+.mindfulness-hero-button i {
+    width: 15px;
+    height: 15px;
+}
+
+.mindfulness-hero-art {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 245px;
+    height: 220px;
+    flex-shrink: 0;
+}
+
+.hero-art-circle {
+    position: absolute;
+    border: 1px solid rgba(110, 101, 152, .2);
+    border-radius: 50%;
+}
+
+.circle-one {
+    width: 195px;
+    height: 195px;
+}
+
+.circle-two {
+    width: 150px;
+    height: 150px;
+    border-style: dashed;
+}
+
+.circle-three {
+    width: 105px;
+    height: 105px;
+    background: rgba(255,255,255,.17);
+}
+
+.hero-art-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 88px;
+    height: 88px;
+    border: 1px solid rgba(255,255,255,.9);
+    border-radius: 50%;
+    background: linear-gradient(145deg, #fff, #e6e0f0);
+    box-shadow: 0 15px 40px rgba(110, 101, 152, .16);
+}
+
+.hero-art-center i {
+    width: 39px;
+    height: 39px;
+    color: var(--mind-accent);
+    stroke-width: 1.4;
+}
+
+.hero-art-star {
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 0 12px rgba(255,255,255,.9);
+}
+
+.star-one {
+    top: 22px;
+    right: 40px;
+}
+
+.star-two {
+    bottom: 34px;
+    right: 20px;
+    width: 5px;
+    height: 5px;
+}
+
+.star-three {
+    top: 85px;
+    left: 9px;
+    width: 5px;
+    height: 5px;
+}
+
+/* =========================================
+   PANEL SYSTEM
+========================================= */
+
+.mindfulness-container .mindfulness-panel {
+    min-width: 0;
+    margin: 0 0 22px;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    background: var(--surface);
+    box-shadow: 0 3px 14px rgba(37, 53, 43, .025);
+}
+
+.mindfulness-container .panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.mindfulness-container .panel-heading > div:first-child {
+    min-width: 0;
+}
+
+.mindfulness-container .section-kicker {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--mind-accent-dark);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.mindfulness-container .panel-heading h2 {
+    margin: 0;
+    color: var(--text);
+    font-family: var(--heading);
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -.4px;
+    line-height: 1.35;
+}
+
+.mindfulness-panel-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: var(--mind-accent-light);
+    color: var(--mind-accent-dark);
+}
+
+.mindfulness-panel-icon i {
+    width: 19px;
+    height: 19px;
+}
+
+.mood-icon {
+    background: #f0edf7;
+    color: #8175a8;
+}
+
+.breathing-icon {
+    background: #eaf0ec;
+    color: #668d72;
+}
+
+.timer-icon {
+    background: #edf0f5;
+    color: #758da8;
+}
+
+.journal-icon {
+    background: #f4eee8;
+    color: #b58a6e;
+}
+
+.mindfulness-container .panel-description {
+    margin: 0 0 21px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   MOOD CHECK-IN
+========================================= */
+
+.mood-panel {
+    width: 100%;
+}
+
+.mood-options {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0 0 23px;
+}
+
+.mood-option {
+    position: relative;
+    display: block;
+    min-width: 0;
+    cursor: pointer;
+}
+
+.mood-option input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.mood-option-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 126px;
+    padding: 15px 8px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    background: #fff;
+    text-align: center;
+    transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+
+.mood-option:hover .mood-option-content {
+    transform: translateY(-2px);
+    border-color: #c7bfdd;
+    background: #faf9fd;
+}
+
+.mood-option input:checked + .mood-option-content {
+    border-color: var(--mind-accent);
+    background: var(--mind-accent-light);
+    box-shadow: 0 0 0 2px rgba(137, 128, 177, .08);
+}
+
+.mood-option input:focus-visible + .mood-option-content {
+    outline: 3px solid rgba(137, 128, 177, .25);
+    outline-offset: 3px;
+}
+
+.mood-emoji {
+    display: block;
+    font-size: 29px;
+    line-height: 1.2;
+}
+
+.mood-option-content strong {
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.mood-option-content small {
+    max-width: 100%;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.mood-note-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mood-note-group label {
+    color: var(--text);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.mood-note-group label span {
+    color: var(--muted);
+    font-weight: 400;
+}
+
+.mood-note-group textarea {
+    width: 100%;
+    min-height: 95px;
+    padding: 13px 15px;
+    resize: vertical;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    outline: none;
+    background: #fcfcfa;
+    color: var(--text);
+    font-size: 12px;
+    line-height: 1.7;
+    transition: .2s ease;
+}
+
+.mood-note-group textarea:focus {
+    border-color: var(--mind-accent);
+    box-shadow: 0 0 0 3px rgba(137, 128, 177, .1);
+}
+
+.mood-note-group textarea::placeholder {
+    color: #a5aaa4;
+}
+
+.save-mood-button,
+.save-journal-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    margin-top: 14px;
+    padding: 10px 17px;
+    border: 0;
+    border-radius: 9px;
+    background: var(--mind-accent-dark);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.save-mood-button:hover,
+.save-journal-button:hover {
+    transform: translateY(-1px);
+    background: #5d557f;
+}
+
+.save-mood-button i,
+.save-journal-button i {
+    width: 15px;
+    height: 15px;
+}
+
+/* =========================================
+   BREATHING EXERCISE
+========================================= */
+
+.breathing-panel {
+    width: 100%;
+}
+
+.breathing-exercise {
+    display: grid;
+    grid-template-columns: minmax(210px, .9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid #eeebf5;
+    border-radius: 16px;
+    background:
+        radial-gradient(circle at 22% 45%, #e9e5f4 0%, transparent 43%),
+        linear-gradient(135deg, #f8f7fb, #f1f3f0);
+}
+
+.breathing-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    aspect-ratio: 1;
+    max-width: 250px;
+    margin: auto;
+}
+
+.breathing-ring {
+    position: absolute;
+    border: 1px solid rgba(137, 128, 177, .18);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.ring-one {
+    inset: 4%;
+}
+
+.ring-two {
+    inset: 14%;
+    border-style: dashed;
+}
+
+.breathing-circle {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52%;
+    aspect-ratio: 1;
+    border: 1px solid rgba(255,255,255,.9);
+    border-radius: 50%;
+    background: linear-gradient(145deg, #dcd5ed, #bcb2d8);
+    box-shadow: 0 12px 35px rgba(110, 101, 152, .16);
+    transform: scale(1);
+    transition:
+        transform 4s ease-in-out,
+        background 1s ease;
+}
+
+.breathing-circle-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    width: 100%;
+    padding: 8px;
+    text-align: center;
+}
+
+.breathing-circle-inner i {
+    width: 23px;
+    height: 23px;
+    color: #5f6e63;
+}
+
+.breathing-circle-inner strong {
+    color: #354d3d;
+    font-family: var(--heading);
+    font-size: clamp(13px, 1.4vw, 17px);
+    font-weight: 800;
+}
+
+.breathing-circle-inner span {
+    max-width: 100%;
+    color: #647568;
+    font-size: 9px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.breathing-circle.inhale {
+    transform: scale(1.28);
+    background: linear-gradient(145deg, #cce2d1, #a6c5ad);
+}
+
+.breathing-circle.hold {
+    transform: scale(1.28);
+    background: linear-gradient(145deg, #dcd5ed, #bcb2d8);
+}
+
+.breathing-circle.exhale {
+    transform: scale(.82);
+    background: linear-gradient(145deg, #d9e5ee, #afc1d2);
+}
+
+/* Breathing information and controls */
+
+.breathing-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    width: 100%;
+}
+
+.breathing-label {
+    margin-bottom: 7px;
+    color: var(--mind-accent-dark);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.breathing-controls h3 {
+    margin: 0 0 8px;
+    color: var(--text);
+    font-family: var(--heading);
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.breathing-controls > p {
+    margin-bottom: 19px;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.breathing-cycle {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: 100%;
+    gap: 7px;
+    margin-bottom: 20px;
+}
+
+.breathing-cycle > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+    padding: 10px 8px;
+    border: 1px solid rgba(137, 128, 177, .13);
+    border-radius: 9px;
+    background: rgba(255,255,255,.7);
+}
+
+.breathing-cycle span {
+    color: var(--mind-accent);
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.breathing-cycle strong {
+    color: var(--text);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.breathing-cycle small {
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.breathing-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    width: 100%;
+}
+
+.breathing-buttons button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 40px;
+    padding: 10px 14px;
+    border: 1px solid var(--mind-accent-dark);
+    border-radius: 9px;
+    background: var(--mind-accent-dark);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.breathing-buttons button:hover:not(:disabled) {
+    background: #5d557f;
+}
+
+.breathing-buttons button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.breathing-buttons button i {
+    width: 14px;
+    height: 14px;
+}
+
+.breathing-buttons .breathing-stop-button {
+    border-color: var(--border);
+    background: #fff;
+    color: var(--muted);
+}
+
+.breathing-buttons .breathing-stop-button:hover:not(:disabled) {
+    border-color: #d5b8b5;
+    background: #fbf4f3;
+    color: #a36e69;
+}
+
+.breathing-session-status {
+    display: block;
+    margin-top: 13px;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   TIMER + JOURNAL LAYOUT
+========================================= */
+
+.mindfulness-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+    align-items: stretch;
+    gap: 22px;
+    margin-bottom: 22px;
+}
+
+.mindfulness-layout > .mindfulness-panel {
+    min-width: 0;
+    height: 100%;
+    margin: 0;
+}
+
+.timer-panel,
+.journal-panel {
+    display: flex;
+    flex-direction: column;
+}
+
+/* =========================================
+   MINDFULNESS TIMER
+========================================= */
+
+.timer-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+    margin: 10px 0 20px;
+    padding: 20px;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #edf1ec, #f5f6f2);
+}
+
+.timer-circle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 175px;
+    max-width: 100%;
+    aspect-ratio: 1;
+    padding: 12px;
+    border: 1px solid rgba(83, 116, 93, .17);
+    border-radius: 50%;
+    background: rgba(255,255,255,.35);
+}
+
+.timer-circle-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(83, 116, 93, .13);
+    border-radius: 50%;
+    background: linear-gradient(145deg, #fff, #e9eee7);
+}
+
+.timer-circle-inner strong {
+    color: #354d3d;
+    font-family: var(--heading);
+    font-size: clamp(36px, 4vw, 46px);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -2px;
+}
+
+.timer-circle-inner span {
+    color: #7e8d7f;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.timer-duration {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 17px;
+}
+
+.timer-duration > span {
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.timer-duration-options {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 7px;
+}
+
+.timer-option {
+    min-width: 0;
+    min-height: 34px;
+    padding: 7px 5px;
+    border: 1px solid rgba(83, 116, 93, .18);
+    border-radius: 8px;
+    background: #fff;
+    color: #718273;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.timer-option:hover {
+    border-color: var(--primary);
+    background: #f3f6f1;
+}
+
+.timer-option.active {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: #fff;
+}
+
+.timer-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: auto;
+}
+
+.timer-controls button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 41px;
+    padding: 10px 14px;
+    border: 1px solid var(--primary);
+    border-radius: 9px;
+    background: var(--primary);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.timer-controls button:hover {
+    background: var(--primary-dark);
+}
+
+.timer-controls button i {
+    width: 14px;
+    height: 14px;
+}
+
+.timer-controls .timer-reset-button {
+    border-color: rgba(83, 116, 93, .2);
+    background: #fff;
+    color: #718273;
+}
+
+.timer-controls .timer-reset-button:hover {
+    border-color: var(--primary);
+    background: #f3f6f1;
+    color: var(--primary-dark);
+}
+
+/* =========================================
+   JOURNAL FORM
+========================================= */
+
+.journal-panel {
+    min-width: 0;
+}
+
+.journal-panel form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.journal-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    width: 100%;
+    min-width: 0;
+}
+
+.journal-form-group label {
+    color: var(--text);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.journal-form-group input,
+.journal-form-group textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    outline: none;
+    background: #fcfcfa;
+    color: var(--text);
+    font-size: 12px;
+    line-height: 1.6;
+    transition: .2s ease;
+}
+
+.journal-form-group input {
+    min-height: 42px;
+}
+
+.journal-form-group textarea {
+    min-height: 145px;
+    resize: vertical;
+}
+
+.journal-form-group input:focus,
+.journal-form-group textarea:focus {
+    border-color: var(--mind-accent);
+    box-shadow: 0 0 0 3px rgba(137, 128, 177, .1);
+}
+
+.journal-form-group input::placeholder,
+.journal-form-group textarea::placeholder {
+    color: #a5aaa4;
+}
+
+.journal-character-count {
+    align-self: flex-end;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.save-journal-button {
+    align-self: flex-start;
+    margin-top: 0;
+}
+
+/* =========================================
+   HISTORY PANELS
+========================================= */
+
+.mood-history-panel,
+.journal-history-panel {
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+.mood-history-count,
+.journal-history-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 27px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: var(--mind-accent-light);
+    color: var(--mind-accent-dark);
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.mood-history-list,
+.journal-history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+}
+
+.mood-history-entry,
+.journal-history-entry {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    width: 100%;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #fff;
+}
+
+.mood-history-emoji,
+.journal-history-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    background: var(--mind-accent-light);
+    font-size: 20px;
+}
+
+.journal-history-icon {
+    background: #edf1e9;
+    color: var(--primary);
+}
+
+.journal-history-icon i {
+    width: 19px;
+    height: 19px;
+}
+
+.mood-history-info,
+.journal-history-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.mood-history-info strong,
+.journal-history-info strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.mood-history-info p,
+.journal-history-info p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.mood-history-info small,
+.journal-history-info small {
+    display: block;
+    margin-top: 7px;
+    color: #a0a79f;
+    font-size: 10px;
+}
+
+.mindfulness-delete {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #a4aaa4;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.mindfulness-delete:hover {
+    background: #fcebea;
+    color: #c46f69;
+}
+
+.mindfulness-delete i {
+    width: 15px;
+    height: 15px;
+}
+
+.mindfulness-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 175px;
+    padding: 25px 15px;
+    color: var(--muted);
+    text-align: center;
+}
+
+.mindfulness-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: var(--mind-accent-light);
+    color: var(--mind-accent-dark);
+}
+
+.mindfulness-empty-icon i {
+    width: 21px;
+    height: 21px;
+}
+
+.mindfulness-empty-state strong {
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.mindfulness-empty-state p {
+    max-width: 300px;
+    margin: 0;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   MINDFULNESS TIP
+========================================= */
+
+.mindfulness-tip {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 5px;
+    padding: 20px 22px;
+    border: 1px solid #e7e2f0;
+    border-radius: 14px;
+    background: linear-gradient(120deg, #f3f0f8, #f7f6f1);
+}
+
+.mindfulness-tip-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #e7e1f2;
+    color: var(--mind-accent-dark);
+}
+
+.mindfulness-tip-icon i {
+    width: 19px;
+    height: 19px;
+}
+
+.mindfulness-tip > div:last-child {
+    min-width: 0;
+}
+
+.mindfulness-tip strong {
+    display: block;
+    margin-bottom: 6px;
+    color: #514a6b;
+    font-family: var(--heading);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.mindfulness-tip p {
+    margin: 0;
+    color: #858095;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.mindfulness-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 27px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.mindfulness-footer span:last-child {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.mindfulness-footer i {
+    width: 13px;
+    height: 13px;
+    color: #d58d88;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+    .mindfulness-container {
+        padding: 27px 25px 35px;
+    }
+
+    .mindfulness-hero {
+        padding: 32px;
+    }
+
+    .mindfulness-hero-art {
+        width: 205px;
+    }
+
+    .breathing-exercise {
+        gap: 20px;
+        padding: 23px;
+    }
+
+    .mindfulness-layout {
+        grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    }
+
+    .mindfulness-container .mindfulness-panel {
+        padding: 22px;
+    }
+}
+
+/* =========================================
+   MOBILE / TABLET PORTRAIT
+========================================= */
+
+@media (max-width: 800px) {
+    .mindfulness-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .mindfulness-layout > .mindfulness-panel {
+        height: auto;
+    }
+
+    .breathing-exercise {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .breathing-visual {
+        max-width: 230px;
+    }
+
+    .breathing-controls {
+        align-items: center;
+        text-align: center;
+    }
+
+    .breathing-cycle {
+        max-width: 480px;
+    }
+
+    .breathing-buttons {
+        justify-content: center;
+    }
+
+    .breathing-session-status {
+        text-align: center;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+    .mindfulness-container {
+        padding: 22px 17px 105px;
+    }
+
+    .mindfulness-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 13px;
+        margin-bottom: 19px;
+    }
+
+    .mindfulness-heading h1 {
+        font-size: 27px;
+        letter-spacing: -1.1px;
+    }
+
+    .mindfulness-heading p {
+        max-width: 100%;
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .mindfulness-date {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        padding: 9px 12px;
+    }
+
+    .mindfulness-date span {
+        font-size: 8px;
+    }
+
+    .mindfulness-date strong {
+        font-size: 10px;
+    }
+
+    .mindfulness-hero {
+        min-height: 0;
+        margin-bottom: 19px;
+        padding: 27px 23px;
+        border-radius: 17px;
+    }
+
+    .mindfulness-hero-content {
+        max-width: 100%;
+    }
+
+    .mindfulness-hero-kicker {
+        margin-bottom: 13px;
+        font-size: 9px;
+    }
+
+    .mindfulness-hero h2 {
+        font-size: 31px;
+        letter-spacing: -1.3px;
+    }
+
+    .mindfulness-hero-content > p {
+        margin-bottom: 17px;
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .mindfulness-hero-button {
+        padding: 10px 13px;
+        font-size: 10px;
+    }
+
+    .mindfulness-hero-art {
+        display: none;
+    }
+
+    .mindfulness-container .mindfulness-panel {
+        margin-bottom: 17px;
+        padding: 19px;
+        border-radius: 14px;
+    }
+
+    .mindfulness-container .panel-heading {
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    .mindfulness-container .panel-heading h2 {
+        font-size: 16px;
+    }
+
+    .mindfulness-container .section-kicker {
+        font-size: 8px;
+    }
+
+    .mindfulness-container .panel-description {
+        margin-bottom: 17px;
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .mindfulness-panel-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+    }
+
+    .mindfulness-panel-icon i {
+        width: 17px;
+        height: 17px;
+    }
+
+    /* Mood */
+
+    .mood-options {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 5px;
+        margin-bottom: 18px;
+    }
+
+    .mood-option-content {
+        justify-content: flex-start;
+        min-height: 104px;
+        gap: 7px;
+        padding: 11px 3px;
+        border-radius: 10px;
+    }
+
+    .mood-emoji {
+        font-size: 23px;
+    }
+
+    .mood-option-content strong {
+        font-size: 10px;
+    }
+
+    .mood-option-content small {
+        font-size: 8px;
+        line-height: 1.4;
+    }
+
+    .mood-note-group label {
+        font-size: 10px;
+    }
+
+    .mood-note-group textarea {
+        min-height: 85px;
+        padding: 11px;
+        font-size: 11px;
+    }
+
+    .save-mood-button,
+    .save-journal-button {
+        min-height: 40px;
+        padding: 10px 13px;
+        font-size: 10px;
+    }
+
+    /* Breathing */
+
+    .breathing-exercise {
+        gap: 15px;
+        padding: 18px 13px;
+    }
+
+    .breathing-visual {
+        width: 100%;
+        max-width: 215px;
+    }
+
+    .breathing-circle-inner strong {
+        font-size: 15px;
+    }
+
+    .breathing-cycle {
+        gap: 5px;
+    }
+
+    .breathing-cycle > div {
+        padding: 9px 5px;
+        text-align: center;
+    }
+
+    .breathing-cycle strong {
+        font-size: 9px;
+    }
+
+    .breathing-cycle small {
+        font-size: 8px;
+    }
+
+    .breathing-controls h3 {
+        font-size: 17px;
+    }
+
+    .breathing-controls > p {
+        font-size: 10px;
+    }
+
+    .breathing-buttons {
+        gap: 7px;
+    }
+
+    .breathing-buttons button {
+        min-height: 39px;
+        padding: 9px 11px;
+        font-size: 9px;
+    }
+
+    /* Timer */
+
+    .timer-display {
+        min-height: 205px;
+        margin: 8px 0 17px;
+    }
+
+    .timer-circle {
+        width: 155px;
+    }
+
+    .timer-circle-inner strong {
+        font-size: 39px;
+    }
+
+    .timer-duration-options {
+        gap: 6px;
+    }
+
+    .timer-option {
+        min-height: 35px;
+        font-size: 9px;
+    }
+
+    .timer-controls {
+        gap: 7px;
+    }
+
+    .timer-controls button {
+        min-height: 40px;
+        padding: 9px 12px;
+        font-size: 9px;
+    }
+
+    /* Journal */
+
+    .journal-panel form {
+        gap: 13px;
+    }
+
+    .journal-form-group label {
+        font-size: 10px;
+    }
+
+    .journal-form-group input {
+        min-height: 40px;
+    }
+
+    .journal-form-group input,
+    .journal-form-group textarea {
+        padding: 11px 12px;
+        font-size: 11px;
+    }
+
+    .journal-form-group textarea {
+        min-height: 125px;
+    }
+
+    /* History */
+
+    .mood-history-count,
+    .journal-history-count {
+        min-height: 24px;
+        padding: 4px 8px;
+        font-size: 9px;
+    }
+
+    .mood-history-entry,
+    .journal-history-entry {
+        gap: 9px;
+        padding: 11px;
+    }
+
+    .mood-history-emoji,
+    .journal-history-icon {
+        width: 35px;
+        height: 35px;
+        border-radius: 9px;
+        font-size: 17px;
+    }
+
+    .mood-history-info strong,
+    .journal-history-info strong {
+        font-size: 11px;
+    }
+
+    .mood-history-info p,
+    .journal-history-info p {
+        font-size: 10px;
+    }
+
+    .mindfulness-empty-state {
+        min-height: 145px;
+    }
+
+    /* Tip & footer */
+
+    .mindfulness-tip {
+        gap: 11px;
+        margin-top: 0;
+        padding: 16px;
+        border-radius: 12px;
+    }
+
+    .mindfulness-tip-icon {
+        width: 34px;
+        height: 34px;
+    }
+
+    .mindfulness-tip strong {
+        font-size: 11px;
+    }
+
+    .mindfulness-tip p {
+        font-size: 10px;
+        line-height: 1.7;
+    }
+
+    .mindfulness-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 22px;
+        font-size: 9px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+    .mindfulness-container {
+        padding-right: 13px;
+        padding-left: 13px;
+    }
+
+    .mindfulness-container .mindfulness-panel {
+        padding: 16px;
+    }
+
+    .mood-options {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 7px;
+    }
+
+    .mood-option-content {
+        min-height: 91px;
+    }
+
+    .mood-emoji {
+        font-size: 22px;
+    }
+
+    .breathing-cycle {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .breathing-cycle > div {
+        align-items: center;
+        padding: 9px;
+    }
+
+    .breathing-buttons button {
+        flex: 1;
+    }
+
+    .timer-controls button {
+        flex: 1;
+    }
+
+    .mindfulness-date {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.mindfulness-container button:focus-visible,
+.mindfulness-container a:focus-visible,
+.mindfulness-container input:focus-visible,
+.mindfulness-container textarea:focus-visible {
+    outline: 3px solid rgba(137, 128, 177, .25);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mindfulness-container *,
+    .mindfulness-container *::before,
+    .mindfulness-container *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}

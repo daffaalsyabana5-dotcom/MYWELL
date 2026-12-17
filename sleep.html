@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f6f0">
+    <meta name="description" content="MYWELL Sleep Tracker — Pantau pola tidur dan bangun kebiasaan istirahat yang lebih baik.">
+
+    <title>Sleep — MYWELL</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/sleep.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- ======================================
+         DESKTOP SIDEBAR
+    ======================================= -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="leaf"></i>
+            </span>
+            <span>mywell<span class="brand-dot">.</span></span>
+        </a>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="nav-menu" aria-label="Workspace navigation">
+
+            <a href="index.html" class="nav-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Overview</span>
+            </a>
+
+            <a href="nutrition.html" class="nav-link">
+                <i data-lucide="apple"></i>
+                <span>Nutrition</span>
+            </a>
+
+            <a href="hydration.html" class="nav-link">
+                <i data-lucide="droplets"></i>
+                <span>Hydration</span>
+            </a>
+
+            <a href="sleep.html" class="nav-link active" aria-current="page">
+                <i data-lucide="moon"></i>
+                <span>Sleep</span>
+            </a>
+
+            <a href="activity.html" class="nav-link">
+                <i data-lucide="activity"></i>
+                <span>Activity</span>
+            </a>
+
+            <a href="mindfulness.html" class="nav-link">
+                <i data-lucide="brain"></i>
+                <span>Mindfulness</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-label intelligence-label">INTELLIGENCE</div>
+
+        <nav class="nav-menu" aria-label="Intelligence navigation">
+
+            <a href="companion.html" class="nav-link">
+                <i data-lucide="sparkles"></i>
+                <span>AI Companion</span>
+                <span class="new-tag">AI</span>
+            </a>
+
+            <a href="insights.html" class="nav-link">
+                <i data-lucide="chart-no-axes-combined"></i>
+                <span>Weekly Insights</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="about.html" class="nav-link">
+                <i data-lucide="info"></i>
+                <span>About MYWELL</span>
+            </a>
+
+            <div class="sidebar-profile">
+
+                <div class="avatar">A</div>
+
+                <div class="profile-info">
+                    <strong>My Profile</strong>
+                    <span>Personal wellness</span>
+                </div>
+
+                <i data-lucide="more-horizontal"></i>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ======================================
+         MAIN CONTENT
+    ======================================= -->
+
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div class="mobile-brand">
+
+                <span class="brand-icon">
+                    <i data-lucide="leaf"></i>
+                </span>
+
+                <strong>mywell<span class="brand-dot">.</span></strong>
+
+            </div>
+
+            <div class="breadcrumb">
+                Workspace
+                <i data-lucide="chevron-right"></i>
+                Sleep
+            </div>
+
+            <div class="topbar-actions">
+
+                <div class="date-display">
+                    <i data-lucide="calendar-days"></i>
+                    <span id="current-date">Today</span>
+                </div>
+
+                <button
+                    class="icon-button notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+                    <i data-lucide="bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-avatar" aria-label="Profile avatar">A</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ======================================
+             SLEEP PAGE
+        ======================================= -->
+
+        <div class="sleep-container">
+
+            <!-- PAGE HEADING -->
+
+            <section class="sleep-heading">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        YOUR DAILY WELLNESS
+                    </div>
+
+                    <h1>Rest <span>Better.</span></h1>
+
+                    <p>
+                        Tidur yang berkualitas adalah bagian penting
+                        dari hidup sehat. Yuk, kenali pola istirahat lo.
+                    </p>
+
+                </div>
+
+                <div class="sleep-date">
+
+                    <span>YOUR WELLNESS JOURNEY</span>
+
+                    <strong id="sleep-date">Today</strong>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 SLEEP OVERVIEW
+            ======================================= -->
+
+            <section class="sleep-overview">
+
+                <div class="sleep-overview-content">
+
+                    <div class="sleep-overview-top">
+
+                        <div>
+                            <span class="sleep-eyebrow">LAST NIGHT'S REST</span>
+                            <h2>Your Sleep Summary</h2>
+                        </div>
+
+                        <div class="sleep-status">
+                            <span class="status-dot"></span>
+                            <span id="sleep-status">Not recorded</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="sleep-overview-grid">
+
+                        <!-- SLEEP ICON -->
+
+                        <div class="sleep-visual">
+
+                            <div class="sleep-moon-circle">
+
+                                <div class="sleep-moon-glow"></div>
+
+                                <i data-lucide="moon-star"></i>
+
+                                <span class="sleep-star star-one"></span>
+                                <span class="sleep-star star-two"></span>
+                                <span class="sleep-star star-three"></span>
+
+                            </div>
+
+                            <span class="sleep-visual-caption">
+                                TIME TO RECHARGE
+                            </span>
+
+                        </div>
+
+
+                        <!-- SLEEP STATISTICS -->
+
+                        <div class="sleep-statistics">
+
+                            <div class="sleep-duration">
+
+                                <span>Total sleep duration</span>
+
+                                <div>
+                                    <strong id="sleep-duration-value">0h 0m</strong>
+                                </div>
+
+                                <p id="sleep-duration-message">
+                                    Catat waktu tidur lo untuk melihat ringkasannya.
+                                </p>
+
+                            </div>
+
+
+                            <div class="sleep-divider"></div>
+
+
+                            <div class="sleep-stats-grid">
+
+                                <div class="sleep-stat-item">
+
+                                    <span>Bedtime</span>
+
+                                    <strong id="sleep-bedtime-value">--:--</strong>
+
+                                </div>
+
+                                <div class="sleep-stat-item">
+
+                                    <span>Wake-up</span>
+
+                                    <strong id="sleep-wakeup-value">--:--</strong>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="sleep-progress-track"
+                                role="progressbar"
+                                aria-label="Sleep goal progress"
+                                aria-valuemin="0"
+                                aria-valuemax="100"
+                                aria-valuenow="0"
+                            >
+                                <div id="sleep-progress-bar"></div>
+                            </div>
+
+                            <div class="sleep-progress-caption">
+
+                                <span>0h</span>
+
+                                <span id="sleep-progress-label">0% of daily goal</span>
+
+                                <span id="sleep-progress-target">8h</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DECORATION -->
+
+                <div class="sleep-decoration" aria-hidden="true">
+
+                    <div class="sleep-orbit orbit-one"></div>
+                    <div class="sleep-orbit orbit-two"></div>
+                    <div class="sleep-orbit orbit-three"></div>
+
+                    <i data-lucide="moon-star"></i>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 SLEEP TRACKER + GOAL
+            ======================================= -->
+
+            <section class="sleep-layout">
+
+
+                <!-- SLEEP TRACKER FORM -->
+
+                <div class="sleep-panel sleep-form-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <span class="section-kicker">RECORD YOUR REST</span>
+                            <h2>Sleep Tracker</h2>
+                        </div>
+
+                        <div class="sleep-panel-icon">
+                            <i data-lucide="clock"></i>
+                        </div>
+
+                    </div>
+
+                    <p class="panel-description">
+                        Masukkan waktu tidur dan bangun untuk mencatat
+                        durasi istirahat lo.
+                    </p>
+
+
+                    <form id="sleep-form">
+
+                        <!-- DATE -->
+
+                        <div class="sleep-form-group">
+
+                            <label for="sleep-entry-date">
+                                Sleep date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="sleep-entry-date"
+                                name="sleepDate"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- BEDTIME + WAKEUP -->
+
+                        <div class="sleep-form-row">
+
+                            <div class="sleep-form-group">
+
+                                <label for="bedtime">
+                                    Bedtime
+                                </label>
+
+                                <div class="sleep-input-wrapper">
+
+                                    <i data-lucide="moon"></i>
+
+                                    <input
+                                        type="time"
+                                        id="bedtime"
+                                        name="bedtime"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="sleep-form-group">
+
+                                <label for="wake-up">
+                                    Wake-up time
+                                </label>
+
+                                <div class="sleep-input-wrapper">
+
+                                    <i data-lucide="sunrise"></i>
+
+                                    <input
+                                        type="time"
+                                        id="wake-up"
+                                        name="wakeUp"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- SLEEP QUALITY -->
+
+                        <div class="sleep-form-group">
+
+                            <label for="sleep-quality">
+                                Sleep quality
+                            </label>
+
+                            <select id="sleep-quality" name="quality" required>
+
+                                <option value="">Select your sleep quality</option>
+                                <option value="Excellent">Excellent</option>
+                                <option value="Good">Good</option>
+                                <option value="Fair">Fair</option>
+                                <option value="Poor">Poor</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- SLEEP NOTES -->
+
+                        <div class="sleep-form-group">
+
+                            <label for="sleep-notes">
+                                Notes <span>(Optional)</span>
+                            </label>
+
+                            <textarea
+                                id="sleep-notes"
+                                name="notes"
+                                rows="3"
+                                maxlength="250"
+                                placeholder="How did you feel after waking up?"
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- SUBMIT -->
+
+                        <button type="submit" class="save-sleep-button">
+
+                            <i data-lucide="plus"></i>
+
+                            Save Sleep Record
+
+                        </button>
+
+                    </form>
+
+
+                    <div class="sleep-form-note">
+
+                        <i data-lucide="info"></i>
+
+                        <p>
+                            Catatan tidur ini berdasarkan input manual,
+                            bukan hasil pengukuran perangkat medis.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SLEEP GOAL -->
+
+                <div class="sleep-panel sleep-goal-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <span class="section-kicker">YOUR DAILY TARGET</span>
+                            <h2>Sleep Goal</h2>
+                        </div>
+
+                        <div class="sleep-panel-icon goal-icon">
+                            <i data-lucide="target"></i>
+                        </div>
+
+                    </div>
+
+                    <p class="panel-description">
+                        Tentukan target durasi tidur yang ingin lo capai.
+                    </p>
+
+
+                    <div class="sleep-goal-display">
+
+                        <div class="sleep-goal-circle">
+
+                            <div class="sleep-goal-circle-inner">
+
+                                <strong id="sleep-goal-value">8</strong>
+
+                                <span>HOURS / DAY</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <form id="sleep-goal-form" class="sleep-goal-form">
+
+                        <label for="sleep-goal-input">
+                            Set your sleep goal
+                        </label>
+
+                        <div class="sleep-goal-input-wrapper">
+
+                            <input
+                                type="number"
+                                id="sleep-goal-input"
+                                min="1"
+                                max="16"
+                                step="0.5"
+                                value="8"
+                                required
+                            >
+
+                            <span>hours</span>
+
+                        </div>
+
+                        <button type="submit" class="save-sleep-goal-button">
+
+                            <i data-lucide="check"></i>
+
+                            Update Goal
+
+                        </button>
+
+                    </form>
+
+
+                    <div class="sleep-goal-note">
+
+                        <i data-lucide="lightbulb"></i>
+
+                        <p>
+                            Orang dewasa umumnya membutuhkan setidaknya
+                            7 jam tidur. Kebutuhan setiap orang bisa berbeda.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 SLEEP HISTORY
+            ======================================= -->
+
+            <section class="sleep-panel sleep-history-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="section-kicker">YOUR SLEEP JOURNAL</span>
+                        <h2>Sleep History</h2>
+                    </div>
+
+                    <div class="sleep-history-count" id="sleep-count">
+                        0 records
+                    </div>
+
+                </div>
+
+
+                <div class="sleep-history-list" id="sleep-history">
+
+                    <div class="sleep-empty-state">
+
+                        <div class="sleep-empty-icon">
+                            <i data-lucide="moon-star"></i>
+                        </div>
+
+                        <strong>No sleep records yet</strong>
+
+                        <p>
+                            Your sleep journal will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 SLEEP TIP
+            ======================================= -->
+
+            <section class="sleep-tip">
+
+                <div class="sleep-tip-icon">
+                    <i data-lucide="sparkles"></i>
+                </div>
+
+                <div>
+
+                    <strong>A little reminder</strong>
+
+                    <p>
+                        Coba pertahankan jadwal tidur dan bangun yang konsisten.
+                        Kurangi paparan layar menjelang tidur dan ciptakan
+                        suasana kamar yang nyaman.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+
+            <footer class="sleep-footer">
+
+                <span>
+                    © 2026 MYWELL. Your health, your rhythm.
+                </span>
+
+                <span>
+                    Built for better living
+                    <i data-lucide="heart"></i>
+                </span>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- ======================================
+     MOBILE BOTTOM NAVIGATION
+======================================= -->
+
+<nav class="mobile-nav" aria-label="Mobile navigation">
+
+    <a href="index.html" class="mobile-nav-link">
+        <i data-lucide="layout-dashboard"></i>
+        <span>Home</span>
+    </a>
+
+    <a href="nutrition.html" class="mobile-nav-link">
+        <i data-lucide="apple"></i>
+        <span>Nutrition</span>
+    </a>
+
+    <a href="hydration.html" class="mobile-nav-link">
+        <i data-lucide="droplets"></i>
+        <span>Water</span>
+    </a>
+
+    <a href="activity.html" class="mobile-nav-link">
+        <i data-lucide="activity"></i>
+        <span>Activity</span>
+    </a>
+
+    <a href="companion.html" class="mobile-nav-link">
+        <i data-lucide="sparkles"></i>
+        <span>AI</span>
+    </a>
+
+</nav>
+
+
+<!-- SCRIPTS -->
+
+<script src="assets/js/app.js"></script>
+<script src="assets/js/sleep.js"></script>
+
+</body>
+</html>

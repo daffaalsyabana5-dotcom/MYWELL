@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f6f0">
+    <meta name="description" content="MYWELL Mindfulness — Take a moment for yourself.">
+
+    <title>Mindfulness — MYWELL</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/mindfulness.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- ======================================
+         DESKTOP SIDEBAR
+    ======================================= -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="leaf"></i>
+            </span>
+            <span>mywell<span class="brand-dot">.</span></span>
+        </a>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="nav-menu" aria-label="Workspace navigation">
+
+            <a href="index.html" class="nav-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Overview</span>
+            </a>
+
+            <a href="nutrition.html" class="nav-link">
+                <i data-lucide="apple"></i>
+                <span>Nutrition</span>
+            </a>
+
+            <a href="hydration.html" class="nav-link">
+                <i data-lucide="droplets"></i>
+                <span>Hydration</span>
+            </a>
+
+            <a href="sleep.html" class="nav-link">
+                <i data-lucide="moon"></i>
+                <span>Sleep</span>
+            </a>
+
+            <a href="activity.html" class="nav-link">
+                <i data-lucide="activity"></i>
+                <span>Activity</span>
+            </a>
+
+            <a href="mindfulness.html" class="nav-link active" aria-current="page">
+                <i data-lucide="brain"></i>
+                <span>Mindfulness</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-label intelligence-label">INTELLIGENCE</div>
+
+        <nav class="nav-menu" aria-label="Intelligence navigation">
+
+            <a href="companion.html" class="nav-link">
+                <i data-lucide="sparkles"></i>
+                <span>AI Companion</span>
+                <span class="new-tag">AI</span>
+            </a>
+
+            <a href="insights.html" class="nav-link">
+                <i data-lucide="chart-no-axes-combined"></i>
+                <span>Weekly Insights</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="about.html" class="nav-link">
+                <i data-lucide="info"></i>
+                <span>About MYWELL</span>
+            </a>
+
+            <div class="sidebar-profile">
+
+                <div class="avatar">A</div>
+
+                <div class="profile-info">
+                    <strong>My Profile</strong>
+                    <span>Personal wellness</span>
+                </div>
+
+                <i data-lucide="more-horizontal"></i>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ======================================
+         MAIN CONTENT
+    ======================================= -->
+
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div class="mobile-brand">
+
+                <span class="brand-icon">
+                    <i data-lucide="leaf"></i>
+                </span>
+
+                <strong>mywell<span class="brand-dot">.</span></strong>
+
+            </div>
+
+            <div class="breadcrumb">
+                Workspace
+                <i data-lucide="chevron-right"></i>
+                Mindfulness
+            </div>
+
+            <div class="topbar-actions">
+
+                <div class="date-display">
+                    <i data-lucide="calendar-days"></i>
+                    <span id="current-date">Today</span>
+                </div>
+
+                <button
+                    class="icon-button notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+                    <i data-lucide="bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-avatar" aria-label="Profile avatar">A</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ======================================
+             MINDFULNESS PAGE
+        ======================================= -->
+
+        <div class="mindfulness-container">
+
+            <!-- PAGE HEADING -->
+
+            <section class="mindfulness-heading">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        YOUR MENTAL WELLNESS
+                    </div>
+
+                    <h1>Find Your <span>Balance.</span></h1>
+
+                    <p>
+                        Beri diri lo waktu untuk berhenti sejenak,
+                        mengenali perasaan, dan menikmati momen sekarang.
+                    </p>
+
+                </div>
+
+                <div class="mindfulness-date">
+
+                    <span>A MOMENT FOR YOURSELF</span>
+
+                    <strong id="mindfulness-date">Today</strong>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 MINDFULNESS HERO
+            ======================================= -->
+
+            <section class="mindfulness-hero">
+
+                <div class="mindfulness-hero-content">
+
+                    <span class="mindfulness-hero-kicker">
+                        A LITTLE SPACE TO BREATHE
+                    </span>
+
+                    <h2>
+                        Slow down.<br>
+                        <span>Be present.</span>
+                    </h2>
+
+                    <p>
+                        Nggak semua hal harus diselesaikan hari ini.
+                        Ambil napas, lepaskan sejenak, dan beri ruang
+                        untuk diri sendiri.
+                    </p>
+
+                    <a href="#breathing-section" class="mindfulness-hero-button">
+
+                        <i data-lucide="wind"></i>
+
+                        Start breathing
+
+                        <i data-lucide="arrow-down-right"></i>
+
+                    </a>
+
+                </div>
+
+
+                <div class="mindfulness-hero-art" aria-hidden="true">
+
+                    <div class="hero-art-circle circle-one"></div>
+                    <div class="hero-art-circle circle-two"></div>
+                    <div class="hero-art-circle circle-three"></div>
+
+                    <div class="hero-art-center">
+                        <i data-lucide="flower-2"></i>
+                    </div>
+
+                    <span class="hero-art-star star-one"></span>
+                    <span class="hero-art-star star-two"></span>
+                    <span class="hero-art-star star-three"></span>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 MOOD CHECK-IN
+            ======================================= -->
+
+            <section class="mindfulness-panel mood-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="section-kicker">EMOTIONAL CHECK-IN</span>
+                        <h2>How are you feeling today?</h2>
+                    </div>
+
+                    <div class="mindfulness-panel-icon mood-icon">
+                        <i data-lucide="heart-handshake"></i>
+                    </div>
+
+                </div>
+
+                <p class="panel-description">
+                    Nggak ada jawaban benar atau salah.
+                    Pilih perasaan yang paling menggambarkan keadaan lo sekarang.
+                </p>
+
+
+                <form id="mood-form">
+
+                    <div class="mood-options">
+
+                        <label class="mood-option">
+
+                            <input
+                                type="radio"
+                                name="mood"
+                                value="Great"
+                                required
+                            >
+
+                            <span class="mood-option-content">
+
+                                <span class="mood-emoji">😊</span>
+
+                                <strong>Great</strong>
+
+                                <small>Feeling amazing</small>
+
+                            </span>
+
+                        </label>
+
+
+                        <label class="mood-option">
+
+                            <input
+                                type="radio"
+                                name="mood"
+                                value="Good"
+                            >
+
+                            <span class="mood-option-content">
+
+                                <span class="mood-emoji">🙂</span>
+
+                                <strong>Good</strong>
+
+                                <small>Doing well</small>
+
+                            </span>
+
+                        </label>
+
+
+                        <label class="mood-option">
+
+                            <input
+                                type="radio"
+                                name="mood"
+                                value="Okay"
+                            >
+
+                            <span class="mood-option-content">
+
+                                <span class="mood-emoji">😐</span>
+
+                                <strong>Okay</strong>
+
+                                <small>Just alright</small>
+
+                            </span>
+
+                        </label>
+
+
+                        <label class="mood-option">
+
+                            <input
+                                type="radio"
+                                name="mood"
+                                value="Low"
+                            >
+
+                            <span class="mood-option-content">
+
+                                <span class="mood-emoji">😔</span>
+
+                                <strong>Low</strong>
+
+                                <small>Feeling down</small>
+
+                            </span>
+
+                        </label>
+
+
+                        <label class="mood-option">
+
+                            <input
+                                type="radio"
+                                name="mood"
+                                value="Stressed"
+                            >
+
+                            <span class="mood-option-content">
+
+                                <span class="mood-emoji">😣</span>
+
+                                <strong>Stressed</strong>
+
+                                <small>Feeling tense</small>
+
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <div class="mood-note-group">
+
+                        <label for="mood-note">
+                            What's on your mind?
+                            <span>(Optional)</span>
+                        </label>
+
+                        <textarea
+                            id="mood-note"
+                            name="note"
+                            rows="3"
+                            maxlength="500"
+                            placeholder="Ceritakan sedikit tentang perasaan lo hari ini..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="save-mood-button">
+
+                        <i data-lucide="heart"></i>
+
+                        Save Mood Check-in
+
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- ======================================
+                 BREATHING EXERCISE
+            ======================================= -->
+
+            <section
+                class="mindfulness-panel breathing-panel"
+                id="breathing-section"
+            >
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="section-kicker">MINDFUL BREATHING</span>
+                        <h2>Take a Breath</h2>
+                    </div>
+
+                    <div class="mindfulness-panel-icon breathing-icon">
+                        <i data-lucide="wind"></i>
+                    </div>
+
+                </div>
+
+                <p class="panel-description">
+                    Ikuti ritme sederhana untuk membantu lo fokus
+                    pada napas dan memberi jeda sejenak.
+                </p>
+
+
+                <div class="breathing-exercise">
+
+                    <div class="breathing-visual" id="breathing-visual">
+
+                        <div class="breathing-ring ring-one"></div>
+                        <div class="breathing-ring ring-two"></div>
+
+                        <div class="breathing-circle" id="breathing-circle">
+
+                            <div class="breathing-circle-inner">
+
+                                <i data-lucide="wind"></i>
+
+                                <strong id="breathing-instruction">
+                                    Ready?
+                                </strong>
+
+                                <span id="breathing-countdown">
+                                    Start when you're ready
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="breathing-controls">
+
+                        <span class="breathing-label">
+                            BREATHING SESSION
+                        </span>
+
+                        <h3>Box Breathing</h3>
+
+                        <p>
+                            Tarik napas, tahan, hembuskan, lalu jeda.
+                            Setiap tahap berlangsung selama 4 detik.
+                        </p>
+
+                        <div class="breathing-cycle">
+
+                            <div>
+                                <span>01</span>
+                                <strong>Inhale</strong>
+                                <small>4 sec</small>
+                            </div>
+
+                            <div>
+                                <span>02</span>
+                                <strong>Hold</strong>
+                                <small>4 sec</small>
+                            </div>
+
+                            <div>
+                                <span>03</span>
+                                <strong>Exhale</strong>
+                                <small>4 sec</small>
+                            </div>
+
+                            <div>
+                                <span>04</span>
+                                <strong>Hold</strong>
+                                <small>4 sec</small>
+                            </div>
+
+                        </div>
+
+                        <div class="breathing-buttons">
+
+                            <button
+                                type="button"
+                                id="breathing-start"
+                                class="breathing-start-button"
+                            >
+                                <i data-lucide="play"></i>
+                                Start Exercise
+                            </button>
+
+                            <button
+                                type="button"
+                                id="breathing-stop"
+                                class="breathing-stop-button"
+                                disabled
+                            >
+                                <i data-lucide="square"></i>
+                                Stop
+                            </button>
+
+                        </div>
+
+                        <span class="breathing-session-status" id="breathing-session-status">
+                            Ready for your first breath.
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 MINDFULNESS TIMER
+            ======================================= -->
+
+            <section class="mindfulness-layout">
+
+                <div class="mindfulness-panel timer-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <span class="section-kicker">QUIET YOUR MIND</span>
+                            <h2>Mindfulness Timer</h2>
+                        </div>
+
+                        <div class="mindfulness-panel-icon timer-icon">
+                            <i data-lucide="timer"></i>
+                        </div>
+
+                    </div>
+
+                    <p class="panel-description">
+                        Sisihkan beberapa menit untuk duduk tenang
+                        dan memperhatikan momen saat ini.
+                    </p>
+
+
+                    <div class="timer-display">
+
+                        <div class="timer-circle">
+
+                            <div class="timer-circle-inner">
+
+                                <strong id="timer-value">05:00</strong>
+
+                                <span id="timer-status">
+                                    READY TO BEGIN
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="timer-duration">
+
+                        <span>CHOOSE DURATION</span>
+
+                        <div class="timer-duration-options">
+
+                            <button
+                                type="button"
+                                class="timer-option active"
+                                data-minutes="5"
+                            >
+                                5 min
+                            </button>
+
+                            <button
+                                type="button"
+                                class="timer-option"
+                                data-minutes="10"
+                            >
+                                10 min
+                            </button>
+
+                            <button
+                                type="button"
+                                class="timer-option"
+                                data-minutes="15"
+                            >
+                                15 min
+                            </button>
+
+                            <button
+                                type="button"
+                                class="timer-option"
+                                data-minutes="20"
+                            >
+                                20 min
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="timer-controls">
+
+                        <button
+                            type="button"
+                            id="timer-start"
+                            class="timer-start-button"
+                        >
+                            <i data-lucide="play"></i>
+                            Start Session
+                        </button>
+
+                        <button
+                            type="button"
+                            id="timer-reset"
+                            class="timer-reset-button"
+                        >
+                            <i data-lucide="rotate-ccw"></i>
+                            Reset
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- JOURNAL -->
+
+                <div class="mindfulness-panel journal-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <span class="section-kicker">DAILY REFLECTION</span>
+                            <h2>My Journal</h2>
+                        </div>
+
+                        <div class="mindfulness-panel-icon journal-icon">
+                            <i data-lucide="notebook-pen"></i>
+                        </div>
+
+                    </div>
+
+                    <p class="panel-description">
+                        Tulis apa pun yang sedang ada di pikiran lo.
+                        Satu kalimat sederhana juga sudah cukup.
+                    </p>
+
+
+                    <form id="journal-form">
+
+                        <div class="journal-form-group">
+
+                            <label for="journal-date">
+                                Journal date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="journal-date"
+                                name="journalDate"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="journal-form-group">
+
+                            <label for="journal-title">
+                                Title
+                            </label>
+
+                            <input
+                                type="text"
+                                id="journal-title"
+                                name="title"
+                                maxlength="80"
+                                placeholder="A little thought..."
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="journal-form-group">
+
+                            <label for="journal-content">
+                                Your thoughts
+                            </label>
+
+                            <textarea
+                                id="journal-content"
+                                name="content"
+                                rows="6"
+                                maxlength="2000"
+                                placeholder="Hari ini gue merasa..."
+                                required
+                            ></textarea>
+
+                            <span class="journal-character-count">
+                                <span id="journal-char-count">0</span>/2000 characters
+                            </span>
+
+                        </div>
+
+
+                        <button type="submit" class="save-journal-button">
+
+                            <i data-lucide="bookmark"></i>
+
+                            Save Journal
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 MOOD HISTORY
+            ======================================= -->
+
+            <section class="mindfulness-panel mood-history-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="section-kicker">YOUR EMOTIONAL JOURNEY</span>
+                        <h2>Mood History</h2>
+                    </div>
+
+                    <div class="mood-history-count" id="mood-count">
+                        0 check-ins
+                    </div>
+
+                </div>
+
+
+                <div class="mood-history-list" id="mood-history">
+
+                    <div class="mindfulness-empty-state">
+
+                        <div class="mindfulness-empty-icon">
+                            <i data-lucide="heart"></i>
+                        </div>
+
+                        <strong>No mood check-ins yet</strong>
+
+                        <p>
+                            Your emotional journal will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 JOURNAL HISTORY
+            ======================================= -->
+
+            <section class="mindfulness-panel journal-history-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="section-kicker">YOUR PERSONAL SPACE</span>
+                        <h2>Journal Entries</h2>
+                    </div>
+
+                    <div class="journal-history-count" id="journal-count">
+                        0 entries
+                    </div>
+
+                </div>
+
+
+                <div class="journal-history-list" id="journal-history">
+
+                    <div class="mindfulness-empty-state">
+
+                        <div class="mindfulness-empty-icon">
+                            <i data-lucide="notebook-pen"></i>
+                        </div>
+
+                        <strong>No journal entries yet</strong>
+
+                        <p>
+                            Your thoughts and reflections will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 MINDFULNESS TIP
+            ======================================= -->
+
+            <section class="mindfulness-tip">
+
+                <div class="mindfulness-tip-icon">
+                    <i data-lucide="sparkles"></i>
+                </div>
+
+                <div>
+
+                    <strong>Give yourself some grace</strong>
+
+                    <p>
+                        Nggak apa-apa kalau hari ini terasa berat.
+                        Lo nggak harus selalu produktif atau punya semua jawaban.
+                        Terkadang, memberi diri sendiri waktu untuk beristirahat
+                        juga merupakan sebuah kemajuan.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+
+            <footer class="mindfulness-footer">
+
+                <span>
+                    © 2026 MYWELL. Your health, your rhythm.
+                </span>
+
+                <span>
+                    Built for better living
+                    <i data-lucide="heart"></i>
+                </span>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- ======================================
+     MOBILE BOTTOM NAVIGATION
+======================================= -->
+
+<nav class="mobile-nav" aria-label="Mobile navigation">
+
+    <a href="index.html" class="mobile-nav-link">
+        <i data-lucide="layout-dashboard"></i>
+        <span>Home</span>
+    </a>
+
+    <a href="nutrition.html" class="mobile-nav-link">
+        <i data-lucide="apple"></i>
+        <span>Nutrition</span>
+    </a>
+
+    <a href="hydration.html" class="mobile-nav-link">
+        <i data-lucide="droplets"></i>
+        <span>Water</span>
+    </a>
+
+    <a href="activity.html" class="mobile-nav-link">
+        <i data-lucide="activity"></i>
+        <span>Activity</span>
+    </a>
+
+    <a href="companion.html" class="mobile-nav-link">
+        <i data-lucide="sparkles"></i>
+        <span>AI</span>
+    </a>
+
+</nav>
+
+
+<!-- SCRIPTS -->
+
+<script src="assets/js/app.js"></script>
+<script src="assets/js/mindfulness.js"></script>
+
+</body>
+</html>

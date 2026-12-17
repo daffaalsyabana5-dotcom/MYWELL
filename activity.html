@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f6f0">
+    <meta name="description" content="MYWELL Activity Tracker — Catat aktivitas fisik dan bangun rutinitas yang lebih aktif.">
+
+    <title>Activity — MYWELL</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/activity.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- ======================================
+         DESKTOP SIDEBAR
+    ======================================= -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="leaf"></i>
+            </span>
+            <span>mywell<span class="brand-dot">.</span></span>
+        </a>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="nav-menu" aria-label="Workspace navigation">
+
+            <a href="index.html" class="nav-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Overview</span>
+            </a>
+
+            <a href="nutrition.html" class="nav-link">
+                <i data-lucide="apple"></i>
+                <span>Nutrition</span>
+            </a>
+
+            <a href="hydration.html" class="nav-link">
+                <i data-lucide="droplets"></i>
+                <span>Hydration</span>
+            </a>
+
+            <a href="sleep.html" class="nav-link">
+                <i data-lucide="moon"></i>
+                <span>Sleep</span>
+            </a>
+
+            <a href="activity.html" class="nav-link active" aria-current="page">
+                <i data-lucide="activity"></i>
+                <span>Activity</span>
+            </a>
+
+            <a href="mindfulness.html" class="nav-link">
+                <i data-lucide="brain"></i>
+                <span>Mindfulness</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-label intelligence-label">INTELLIGENCE</div>
+
+        <nav class="nav-menu" aria-label="Intelligence navigation">
+
+            <a href="companion.html" class="nav-link">
+                <i data-lucide="sparkles"></i>
+                <span>AI Companion</span>
+                <span class="new-tag">AI</span>
+            </a>
+
+            <a href="insights.html" class="nav-link">
+                <i data-lucide="chart-no-axes-combined"></i>
+                <span>Weekly Insights</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="about.html" class="nav-link">
+                <i data-lucide="info"></i>
+                <span>About MYWELL</span>
+            </a>
+
+            <div class="sidebar-profile">
+
+                <div class="avatar">A</div>
+
+                <div class="profile-info">
+                    <strong>My Profile</strong>
+                    <span>Personal wellness</span>
+                </div>
+
+                <i data-lucide="more-horizontal"></i>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ======================================
+         MAIN CONTENT
+    ======================================= -->
+
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div class="mobile-brand">
+
+                <span class="brand-icon">
+                    <i data-lucide="leaf"></i>
+                </span>
+
+                <strong>mywell<span class="brand-dot">.</span></strong>
+
+            </div>
+
+            <div class="breadcrumb">
+                Workspace
+                <i data-lucide="chevron-right"></i>
+                Activity
+            </div>
+
+            <div class="topbar-actions">
+
+                <div class="date-display">
+                    <i data-lucide="calendar-days"></i>
+                    <span id="current-date">Today</span>
+                </div>
+
+                <button
+                    class="icon-button notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+                    <i data-lucide="bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-avatar" aria-label="Profile avatar">A</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ======================================
+             ACTIVITY PAGE
+        ======================================= -->
+
+        <div class="activity-container">
+
+            <!-- PAGE HEADING -->
+
+            <section class="activity-heading">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        MOVE WITH PURPOSE
+                    </div>
+
+                    <h1>Stay <span>Active.</span></h1>
+
+                    <p>
+                        Setiap gerakan berarti. Pantau aktivitas fisik,
+                        bangun kebiasaan sehat, dan rayakan progres kecil lo.
+                    </p>
+
+                </div>
+
+                <div class="activity-date">
+
+                    <span>YOUR DAILY MOVEMENT</span>
+
+                    <strong id="activity-date">Today</strong>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 ACTIVITY OVERVIEW
+            ======================================= -->
+
+            <section class="activity-overview">
+
+                <div class="activity-overview-content">
+
+                    <div class="activity-overview-top">
+
+                        <div>
+                            <span class="activity-eyebrow">YOUR DAILY MOVEMENT</span>
+                            <h2>Activity Summary</h2>
+                        </div>
+
+                        <div class="activity-status">
+                            <span class="status-dot"></span>
+                            <span id="activity-status">Ready to move</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="activity-overview-grid">
+
+                        <!-- ACTIVITY VISUAL -->
+
+                        <div class="activity-visual">
+
+                            <div class="activity-visual-circle">
+
+                                <div class="activity-visual-glow"></div>
+
+                                <i data-lucide="footprints"></i>
+
+                                <span class="activity-orbit-dot"></span>
+
+                            </div>
+
+                            <span class="activity-visual-caption">
+                                KEEP MOVING FORWARD
+                            </span>
+
+                        </div>
+
+
+                        <!-- ACTIVITY STATISTICS -->
+
+                        <div class="activity-statistics">
+
+                            <div class="activity-main-stat">
+
+                                <span>Total active time</span>
+
+                                <strong id="activity-duration-value">0 min</strong>
+
+                                <p id="activity-duration-message">
+                                    Catat aktivitas pertama lo hari ini.
+                                </p>
+
+                            </div>
+
+
+                            <div class="activity-divider"></div>
+
+
+                            <div class="activity-stats-grid">
+
+                                <div class="activity-stat-item">
+
+                                    <span>Activities</span>
+
+                                    <strong id="activity-count-value">0</strong>
+
+                                </div>
+
+                                <div class="activity-stat-item">
+
+                                    <span>Daily goal</span>
+
+                                    <strong id="activity-goal-value">30 min</strong>
+
+                                </div>
+
+                            </div>
+
+
+                            <div
+                                class="activity-progress-track"
+                                role="progressbar"
+                                aria-label="Daily activity goal progress"
+                                aria-valuemin="0"
+                                aria-valuemax="100"
+                                aria-valuenow="0"
+                            >
+                                <div id="activity-progress-bar"></div>
+                            </div>
+
+                            <div class="activity-progress-caption">
+
+                                <span>0 min</span>
+
+                                <span id="activity-progress-label">0% completed</span>
+
+                                <span id="activity-progress-target">30 min</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DECORATION -->
+
+                <div class="activity-decoration" aria-hidden="true">
+
+                    <div class="activity-orbit orbit-one"></div>
+                    <div class="activity-orbit orbit-two"></div>
+                    <div class="activity-orbit orbit-three"></div>
+
+                    <i data-lucide="activity"></i>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 ACTIVITY FORM + GOAL
+            ======================================= -->
+
+            <section class="activity-layout">
+
+
+                <!-- ACTIVITY FORM -->
+
+                <div class="activity-panel activity-form-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <span class="section-kicker">RECORD YOUR MOVEMENT</span>
+                            <h2>Log Activity</h2>
+                        </div>
+
+                        <div class="activity-panel-icon">
+                            <i data-lucide="plus-circle"></i>
+                        </div>
+
+                    </div>
+
+                    <p class="panel-description">
+                        Catat aktivitas fisik yang sudah lo lakukan hari ini.
+                    </p>
+
+
+                    <form id="activity-form">
+
+                        <!-- ACTIVITY DATE -->
+
+                        <div class="activity-form-group">
+
+                            <label for="activity-entry-date">
+                                Activity date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="activity-entry-date"
+                                name="activityDate"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- ACTIVITY TYPE -->
+
+                        <div class="activity-form-group">
+
+                            <label for="activity-type">
+                                Activity type
+                            </label>
+
+                            <select id="activity-type" name="activityType" required>
+
+                                <option value="">Select an activity</option>
+
+                                <option value="Walking">Walking</option>
+                                <option value="Running">Running</option>
+                                <option value="Cycling">Cycling</option>
+                                <option value="Swimming">Swimming</option>
+                                <option value="Gym">Gym / Strength Training</option>
+                                <option value="Yoga">Yoga</option>
+                                <option value="Stretching">Stretching</option>
+                                <option value="Dancing">Dancing</option>
+                                <option value="Sports">Sports</option>
+                                <option value="Other">Other</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- DURATION + INTENSITY -->
+
+                        <div class="activity-form-row">
+
+                            <div class="activity-form-group">
+
+                                <label for="activity-duration">
+                                    Duration
+                                </label>
+
+                                <div class="activity-input-wrapper">
+
+                                    <i data-lucide="clock"></i>
+
+                                    <input
+                                        type="number"
+                                        id="activity-duration"
+                                        name="duration"
+                                        min="1"
+                                        max="1440"
+                                        placeholder="30"
+                                        required
+                                    >
+
+                                    <span>min</span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="activity-form-group">
+
+                                <label for="activity-intensity">
+                                    Intensity
+                                </label>
+
+                                <select
+                                    id="activity-intensity"
+                                    name="intensity"
+                                    required
+                                >
+
+                                    <option value="">Select</option>
+                                    <option value="Light">Light</option>
+                                    <option value="Moderate">Moderate</option>
+                                    <option value="Vigorous">Vigorous</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- NOTES -->
+
+                        <div class="activity-form-group">
+
+                            <label for="activity-notes">
+                                Notes <span>(Optional)</span>
+                            </label>
+
+                            <textarea
+                                id="activity-notes"
+                                name="notes"
+                                rows="3"
+                                maxlength="250"
+                                placeholder="How did your activity feel?"
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- SUBMIT -->
+
+                        <button type="submit" class="save-activity-button">
+
+                            <i data-lucide="plus"></i>
+
+                            Save Activity
+
+                        </button>
+
+                    </form>
+
+
+                    <div class="activity-form-note">
+
+                        <i data-lucide="info"></i>
+
+                        <p>
+                            Durasi aktivitas dicatat berdasarkan input manual.
+                            MYWELL tidak mengukur gerakan secara otomatis.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DAILY GOAL -->
+
+                <div class="activity-panel activity-goal-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <span class="section-kicker">YOUR DAILY TARGET</span>
+                            <h2>Movement Goal</h2>
+                        </div>
+
+                        <div class="activity-panel-icon goal-icon">
+                            <i data-lucide="target"></i>
+                        </div>
+
+                    </div>
+
+                    <p class="panel-description">
+                        Tentukan target waktu aktivitas fisik harian lo.
+                    </p>
+
+
+                    <div class="activity-goal-display">
+
+                        <div class="activity-goal-circle">
+
+                            <div class="activity-goal-circle-inner">
+
+                                <strong id="activity-goal-circle-value">30</strong>
+
+                                <span>MIN / DAY</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <form id="activity-goal-form" class="activity-goal-form">
+
+                        <label for="activity-goal-input">
+                            Set your daily goal
+                        </label>
+
+                        <div class="activity-goal-input-wrapper">
+
+                            <input
+                                type="number"
+                                id="activity-goal-input"
+                                min="1"
+                                max="1440"
+                                value="30"
+                                required
+                            >
+
+                            <span>minutes</span>
+
+                        </div>
+
+                        <button type="submit" class="save-activity-goal-button">
+
+                            <i data-lucide="check"></i>
+
+                            Update Goal
+
+                        </button>
+
+                    </form>
+
+
+                    <div class="activity-goal-note">
+
+                        <i data-lucide="lightbulb"></i>
+
+                        <p>
+                            Mulai dari aktivitas ringan dan tingkatkan
+                            secara bertahap sesuai kemampuan tubuh.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 QUICK ACTIVITY
+            ======================================= -->
+
+            <section class="activity-panel quick-activity-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="section-kicker">GET MOVING</span>
+                        <h2>Quick Activities</h2>
+                    </div>
+
+                    <span class="quick-activity-label">
+                        QUICK SELECT
+                    </span>
+
+                </div>
+
+                <p class="panel-description">
+                    Pilih aktivitas untuk mengisi form dengan lebih cepat.
+                </p>
+
+
+                <div class="quick-activity-grid">
+
+                    <button
+                        type="button"
+                        class="quick-activity-option"
+                        data-activity="Walking"
+                        data-duration="20"
+                        data-intensity="Light"
+                    >
+                        <span class="quick-activity-icon walking">
+                            <i data-lucide="footprints"></i>
+                        </span>
+
+                        <strong>Walking</strong>
+
+                        <span>20 minutes</span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="quick-activity-option"
+                        data-activity="Running"
+                        data-duration="30"
+                        data-intensity="Vigorous"
+                    >
+                        <span class="quick-activity-icon running">
+                            <i data-lucide="timer"></i>
+                        </span>
+
+                        <strong>Running</strong>
+
+                        <span>30 minutes</span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="quick-activity-option"
+                        data-activity="Cycling"
+                        data-duration="30"
+                        data-intensity="Moderate"
+                    >
+                        <span class="quick-activity-icon cycling">
+                            <i data-lucide="bike"></i>
+                        </span>
+
+                        <strong>Cycling</strong>
+
+                        <span>30 minutes</span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="quick-activity-option"
+                        data-activity="Yoga"
+                        data-duration="15"
+                        data-intensity="Light"
+                    >
+                        <span class="quick-activity-icon yoga">
+                            <i data-lucide="flower-2"></i>
+                        </span>
+
+                        <strong>Yoga</strong>
+
+                        <span>15 minutes</span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="quick-activity-option"
+                        data-activity="Swimming"
+                        data-duration="30"
+                        data-intensity="Moderate"
+                    >
+                        <span class="quick-activity-icon swimming">
+                            <i data-lucide="waves"></i>
+                        </span>
+
+                        <strong>Swimming</strong>
+
+                        <span>30 minutes</span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="quick-activity-option"
+                        data-activity="Stretching"
+                        data-duration="10"
+                        data-intensity="Light"
+                    >
+                        <span class="quick-activity-icon stretching">
+                            <i data-lucide="move"></i>
+                        </span>
+
+                        <strong>Stretching</strong>
+
+                        <span>10 minutes</span>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 ACTIVITY HISTORY
+            ======================================= -->
+
+            <section class="activity-panel activity-history-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="section-kicker">YOUR MOVEMENT JOURNAL</span>
+                        <h2>Activity History</h2>
+                    </div>
+
+                    <div class="activity-history-count" id="activity-count">
+                        0 records
+                    </div>
+
+                </div>
+
+
+                <div class="activity-history-list" id="activity-history">
+
+                    <div class="activity-empty-state">
+
+                        <div class="activity-empty-icon">
+                            <i data-lucide="footprints"></i>
+                        </div>
+
+                        <strong>No activities yet</strong>
+
+                        <p>
+                            Your movement journal will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ======================================
+                 ACTIVITY TIP
+            ======================================= -->
+
+            <section class="activity-tip">
+
+                <div class="activity-tip-icon">
+                    <i data-lucide="sparkles"></i>
+                </div>
+
+                <div>
+
+                    <strong>Small steps, big progress</strong>
+
+                    <p>
+                        Tidak harus selalu olahraga berat. Berjalan kaki,
+                        naik tangga, atau melakukan peregangan juga bisa
+                        menjadi bagian dari rutinitas aktif lo.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+
+            <footer class="activity-footer">
+
+                <span>
+                    © 2026 MYWELL. Your health, your rhythm.
+                </span>
+
+                <span>
+                    Built for better living
+                    <i data-lucide="heart"></i>
+                </span>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- ======================================
+     MOBILE BOTTOM NAVIGATION
+======================================= -->
+
+<nav class="mobile-nav" aria-label="Mobile navigation">
+
+    <a href="index.html" class="mobile-nav-link">
+        <i data-lucide="layout-dashboard"></i>
+        <span>Home</span>
+    </a>
+
+    <a href="nutrition.html" class="mobile-nav-link">
+        <i data-lucide="apple"></i>
+        <span>Nutrition</span>
+    </a>
+
+    <a href="hydration.html" class="mobile-nav-link">
+        <i data-lucide="droplets"></i>
+        <span>Water</span>
+    </a>
+
+    <a href="activity.html" class="mobile-nav-link active">
+        <i data-lucide="activity"></i>
+        <span>Activity</span>
+    </a>
+
+    <a href="companion.html" class="mobile-nav-link">
+        <i data-lucide="sparkles"></i>
+        <span>AI</span>
+    </a>
+
+</nav>
+
+
+<!-- SCRIPTS -->
+
+<script src="assets/js/app.js"></script>
+<script src="assets/js/activity.js"></script>
+
+</body>
+</html>

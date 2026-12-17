@@ -1,0 +1,9 @@
+{
+  "name": "mywell",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MYWELL - Your Personal Health Companion",
+  "devDependencies": {
+    "vercel": "^69.4.0"
+  }
+}

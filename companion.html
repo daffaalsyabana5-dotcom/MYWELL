@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f6f0">
+  <title>AI Companion — mywell.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/companion.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <a href="index.html" class="brand">
+      <span class="brand-icon"><i data-lucide="leaf"></i></span>
+      <span>mywell<span class="brand-dot">.</span></span>
+    </a>
+
+    <div class="sidebar-label">MENU</div>
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link"><i data-lucide="layout-dashboard"></i><span>Overview</span></a>
+      <a href="nutrition.html" class="nav-link"><i data-lucide="utensils"></i><span>Nutrition</span></a>
+      <a href="hydration.html" class="nav-link"><i data-lucide="droplets"></i><span>Hydration</span></a>
+      <a href="sleep.html" class="nav-link"><i data-lucide="moon"></i><span>Sleep</span></a>
+      <a href="activity.html" class="nav-link"><i data-lucide="activity"></i><span>Activity</span></a>
+      <a href="mindfulness.html" class="nav-link"><i data-lucide="brain"></i><span>Mindfulness</span></a>
+    </nav>
+
+    <div class="intelligence-label">INTELLIGENCE</div>
+    <nav class="nav-menu">
+      <a href="companion.html" class="nav-link active">
+        <i data-lucide="sparkles"></i><span>AI Companion</span><span class="new-tag">AI</span>
+      </a>
+      <a href="insights.html" class="nav-link"><i data-lucide="chart-no-axes-combined"></i><span>Weekly Insights</span></a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="about.html" class="nav-link"><i data-lucide="info"></i><span>About MYWELL</span></a>
+      <div class="sidebar-profile">
+        <div class="avatar">M</div>
+        <div class="profile-info"><strong>My Wellness</strong><span>Personal space</span></div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <div class="mobile-brand">
+        <span class="brand-icon"><i data-lucide="leaf"></i></span>
+        <strong>mywell<span class="brand-dot">.</span></strong>
+      </div>
+      <div class="breadcrumb">Intelligence <span>/</span> AI Companion</div>
+      <div class="topbar-actions">
+        <div class="date-display" id="current-date"></div>
+        <button class="icon-button" type="button" aria-label="Notifications"><i data-lucide="bell"></i></button>
+        <div class="topbar-avatar">M</div>
+      </div>
+    </header>
+
+    <section class="companion-container">
+      <div class="companion-heading">
+        <div>
+          <span class="companion-eyebrow"><span class="online-dot"></span> YOUR WELLNESS ASSISTANT</span>
+          <h1>AI Companion<span>.</span></h1>
+          <p>Tempat ngobrol, bertanya, dan menemukan langkah kecil untuk hidup lebih sehat.</p>
+        </div>
+        <button class="new-chat-button" id="new-chat" type="button">
+          <i data-lucide="plus"></i><span>New conversation</span>
+        </button>
+      </div>
+
+      <div class="companion-layout">
+        <section class="chat-panel">
+          <div class="chat-header">
+            <div class="assistant-identity">
+              <div class="assistant-avatar"><i data-lucide="sparkles"></i></div>
+              <div>
+                <strong>MYWELL Assistant</strong>
+                <span><span class="online-dot"></span> Ready to help</span>
+              </div>
+            </div>
+            <span class="chat-model-label"><i data-lucide="shield-check"></i> Wellness AI</span>
+          </div>
+
+          <div class="chat-messages" id="chat-messages" aria-live="polite">
+            <div class="welcome-message" id="welcome-message">
+              <div class="welcome-orb"><i data-lucide="sparkles"></i></div>
+              <span class="welcome-kicker">A LITTLE SUPPORT GOES A LONG WAY</span>
+              <h2>Hey there!<br>How are you feeling today?</h2>
+              <p>Aku di sini buat bantu kamu memahami kebiasaan sehat dan menemukan cara sederhana untuk merawat diri.</p>
+
+              <div class="suggestion-grid">
+                <button class="suggestion-card" type="button" data-prompt="Bagaimana cara menjaga pola makan yang lebih sehat?">
+                  <span class="suggestion-icon nutrition"><i data-lucide="apple"></i></span>
+                  <span><strong>Healthy eating</strong><small>Tips pola makan sehat</small></span>
+                  <i data-lucide="arrow-up-right"></i>
+                </button>
+                <button class="suggestion-card" type="button" data-prompt="Apa yang bisa aku lakukan agar kualitas tidurku lebih baik?">
+                  <span class="suggestion-icon sleep"><i data-lucide="moon"></i></span>
+                  <span><strong>Better sleep</strong><small>Bangun rutinitas tidur</small></span>
+                  <i data-lucide="arrow-up-right"></i>
+                </button>
+                <button class="suggestion-card" type="button" data-prompt="Aku ingin mulai rutin berolahraga. Bagaimana cara memulainya?">
+                  <span class="suggestion-icon activity"><i data-lucide="footprints"></i></span>
+                  <span><strong>Daily movement</strong><small>Mulai aktif bergerak</small></span>
+                  <i data-lucide="arrow-up-right"></i>
+                </button>
+                <button class="suggestion-card" type="button" data-prompt="Aku sedang merasa stres. Apa langkah sederhana yang bisa membantu?">
+                  <span class="suggestion-icon mind"><i data-lucide="heart-handshake"></i></span>
+                  <span><strong>Mindfulness</strong><small>Kelola stres harian</small></span>
+                  <i data-lucide="arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-error" id="chat-error" role="alert" hidden></div>
+
+          <form class="chat-composer" id="chat-form">
+            <label class="sr-only" for="chat-input">Write your message</label>
+            <textarea id="chat-input" rows="1" maxlength="2000" placeholder="Ask anything about your wellness..." required></textarea>
+            <div class="composer-bottom">
+              <span><i data-lucide="lock"></i> Your conversation stays in this session</span>
+              <div class="composer-actions">
+                <span id="character-count">0 / 2000</span>
+                <button class="send-button" id="send-button" type="submit" aria-label="Send message">
+                  <i data-lucide="arrow-up"></i>
+                </button>
+              </div>
+            </div>
+          </form>
+          <p class="chat-disclaimer">MYWELL AI memberikan informasi wellness umum, bukan diagnosis atau pengganti konsultasi tenaga kesehatan profesional.</p>
+        </section>
+
+        <aside class="companion-aside">
+          <div class="aside-card assistant-about">
+            <div class="aside-card-icon"><i data-lucide="heart-pulse"></i></div>
+            <span class="aside-kicker">MEET YOUR COMPANION</span>
+            <h3>A healthier you, one step at a time.</h3>
+            <p>MYWELL Assistant membantu kamu memahami kebiasaan sehari-hari dengan informasi yang mudah dipahami dan saran yang realistis.</p>
+            <div class="assistant-tags">
+              <span>Nutrition</span><span>Sleep</span><span>Activity</span><span>Mindfulness</span>
+            </div>
+          </div>
+
+          <div class="aside-card conversation-guide">
+            <span class="aside-kicker">YOU CAN ASK ABOUT</span>
+            <div class="guide-item"><i data-lucide="utensils"></i><span>Ide makanan seimbang</span></div>
+            <div class="guide-item"><i data-lucide="droplets"></i><span>Kebiasaan minum air</span></div>
+            <div class="guide-item"><i data-lucide="moon"></i><span>Rutinitas tidur</span></div>
+            <div class="guide-item"><i data-lucide="activity"></i><span>Aktivitas fisik harian</span></div>
+            <div class="guide-item"><i data-lucide="brain"></i><span>Relaksasi dan mindfulness</span></div>
+          </div>
+
+          <div class="safety-note">
+            <i data-lucide="info"></i>
+            <p>Jika mengalami gejala serius atau kondisi darurat, segera hubungi tenaga kesehatan atau layanan darurat setempat.</p>
+          </div>
+        </aside>
+      </div>
+      <footer class="companion-footer">Small steps. Better days. <span>© 2026 MYWELL</span></footer>
+    </section>
+  </main>
+</div>
+
+<nav class="mobile-nav">
+  <a href="index.html" class="mobile-nav-link"><i data-lucide="layout-dashboard"></i><span>Home</span></a>
+  <a href="nutrition.html" class="mobile-nav-link"><i data-lucide="utensils"></i><span>Nutrition</span></a>
+  <a href="hydration.html" class="mobile-nav-link"><i data-lucide="droplets"></i><span>Water</span></a>
+  <a href="companion.html" class="mobile-nav-link active"><i data-lucide="sparkles"></i><span>AI</span></a>
+</nav>
+
+<script src="assets/js/app.js"></script>
+<script src="assets/js/companion.js"></script>
+</body>
+</html>

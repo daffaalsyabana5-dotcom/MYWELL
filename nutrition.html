@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f6f0">
+
+    <meta
+        name="description"
+        content="MYWELL Nutrition — Catat makanan, pantau asupan nutrisi, dan bangun kebiasaan makan yang lebih seimbang."
+    >
+
+    <title>Nutrition — MYWELL</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/nutrition.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- =====================================
+         DESKTOP SIDEBAR
+    ====================================== -->
+
+    <aside class="sidebar">
+
+        <!-- BRAND -->
+        <a href="index.html" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="leaf"></i>
+            </span>
+
+            <span>mywell<span class="brand-dot">.</span></span>
+        </a>
+
+        <!-- WORKSPACE -->
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="nav-menu" aria-label="Workspace navigation">
+
+            <a href="index.html" class="nav-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Overview</span>
+            </a>
+
+            <a
+                href="nutrition.html"
+                class="nav-link active"
+                aria-current="page"
+            >
+                <i data-lucide="apple"></i>
+                <span>Nutrition</span>
+            </a>
+
+            <a href="hydration.html" class="nav-link">
+                <i data-lucide="droplets"></i>
+                <span>Hydration</span>
+            </a>
+
+            <a href="sleep.html" class="nav-link">
+                <i data-lucide="moon"></i>
+                <span>Sleep</span>
+            </a>
+
+            <a href="activity.html" class="nav-link">
+                <i data-lucide="activity"></i>
+                <span>Activity</span>
+            </a>
+
+            <a href="mindfulness.html" class="nav-link">
+                <i data-lucide="brain"></i>
+                <span>Mindfulness</span>
+            </a>
+
+        </nav>
+
+        <!-- INTELLIGENCE -->
+        <div class="sidebar-label intelligence-label">
+            INTELLIGENCE
+        </div>
+
+        <nav class="nav-menu" aria-label="Intelligence navigation">
+
+            <a href="companion.html" class="nav-link">
+                <i data-lucide="sparkles"></i>
+                <span>AI Companion</span>
+                <span class="new-tag">AI</span>
+            </a>
+
+            <a href="insights.html" class="nav-link">
+                <i data-lucide="chart-no-axes-combined"></i>
+                <span>Weekly Insights</span>
+            </a>
+
+        </nav>
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+
+            <a href="about.html" class="nav-link">
+                <i data-lucide="info"></i>
+                <span>About MYWELL</span>
+            </a>
+
+            <div class="sidebar-profile">
+
+                <div class="avatar">A</div>
+
+                <div class="profile-info">
+                    <strong>My Profile</strong>
+                    <span>Personal wellness</span>
+                </div>
+
+                <i data-lucide="more-horizontal"></i>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <!-- MOBILE BRAND -->
+            <div class="mobile-brand">
+
+                <span class="brand-icon">
+                    <i data-lucide="leaf"></i>
+                </span>
+
+                <strong>
+                    mywell<span class="brand-dot">.</span>
+                </strong>
+
+            </div>
+
+            <!-- BREADCRUMB -->
+            <div class="breadcrumb">
+                Workspace
+                <i data-lucide="chevron-right"></i>
+                Nutrition
+            </div>
+
+            <!-- TOPBAR ACTIONS -->
+            <div class="topbar-actions">
+
+                <div class="date-display">
+                    <i data-lucide="calendar-days"></i>
+                    <span id="current-date"></span>
+                </div>
+
+                <div class="topbar-avatar" aria-label="Profile avatar">
+                    A
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- =====================================
+             NUTRITION CONTENT
+        ====================================== -->
+
+        <div class="nutrition-container">
+
+            <!-- PAGE HEADING -->
+            <section class="nutrition-heading">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        YOUR FOOD JOURNAL
+                    </div>
+
+                    <h1>
+                        Eat well,
+                        <span>live well.</span>
+                    </h1>
+
+                    <p>
+                        Kenali apa yang kamu konsumsi dan bangun
+                        kebiasaan makan yang lebih seimbang setiap hari.
+                    </p>
+
+                </div>
+
+                <div class="nutrition-date">
+
+                    <span>TODAY</span>
+                    <strong id="nutrition-date"></strong>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================
+                 DAILY NUTRITION SUMMARY
+            ================================== -->
+
+            <section class="nutrition-summary">
+
+                <!-- CALORIES -->
+                <div class="summary-main">
+
+                    <span class="summary-label">
+                        TOTAL ENERGY RECORDED
+                    </span>
+
+                    <div class="calorie-value">
+
+                        <strong id="total-calories">0</strong>
+                        <span>kcal</span>
+
+                    </div>
+
+                    <p>
+                        Perkiraan energi dari makanan yang
+                        kamu catat hari ini.
+                    </p>
+
+                </div>
+
+
+                <div class="summary-divider"></div>
+
+
+                <!-- MACRONUTRIENTS -->
+                <div class="macro-list">
+
+                    <!-- PROTEIN -->
+                    <div class="macro-item">
+
+                        <div class="macro-heading">
+                            <span>Protein</span>
+                            <strong id="total-protein">0 g</strong>
+                        </div>
+
+                        <div class="macro-track">
+                            <span id="protein-bar"></span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- CARBOHYDRATES -->
+                    <div class="macro-item">
+
+                        <div class="macro-heading">
+                            <span>Carbohydrates</span>
+                            <strong id="total-carbs">0 g</strong>
+                        </div>
+
+                        <div class="macro-track">
+                            <span id="carbs-bar"></span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FAT -->
+                    <div class="macro-item">
+
+                        <div class="macro-heading">
+                            <span>Fat</span>
+                            <strong id="total-fat">0 g</strong>
+                        </div>
+
+                        <div class="macro-track">
+                            <span id="fat-bar"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================
+                 NUTRITION LAYOUT
+            ================================== -->
+
+            <section class="nutrition-layout">
+
+
+                <!-- =================================
+                     FOOD INPUT FORM
+                ================================== -->
+
+                <div class="nutrition-form-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <span class="section-kicker">
+                                ADD TO YOUR JOURNAL
+                            </span>
+
+                            <h2>Log your meal</h2>
+                        </div>
+
+                        <span class="form-icon">
+                            <i data-lucide="utensils"></i>
+                        </span>
+
+                    </div>
+
+
+                    <form id="meal-form">
+
+                        <!-- FOOD NAME -->
+                        <div class="form-group">
+
+                            <label for="meal-name">
+                                Food name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="meal-name"
+                                placeholder="Contoh: Nasi ayam panggang"
+                                maxlength="100"
+                                autocomplete="off"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- CATEGORY AND DATE -->
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="meal-category">
+                                    Meal category
+                                </label>
+
+                                <select id="meal-category" required>
+
+                                    <option value="Breakfast">
+                                        Breakfast
+                                    </option>
+
+                                    <option value="Lunch">
+                                        Lunch
+                                    </option>
+
+                                    <option value="Dinner">
+                                        Dinner
+                                    </option>
+
+                                    <option value="Snack">
+                                        Snack
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="meal-date">
+                                    Date
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="meal-date"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PORTION -->
+                        <div class="form-group">
+
+                            <label for="meal-portion">
+                                Portion / serving
+                            </label>
+
+                            <input
+                                type="text"
+                                id="meal-portion"
+                                placeholder="Contoh: 1 porsi, 150 gram"
+                                maxlength="60"
+                                autocomplete="off"
+                            >
+
+                        </div>
+
+
+                        <!-- NUTRITION INFORMATION -->
+                        <div class="nutrition-input-heading">
+
+                            <span>NUTRITION INFORMATION</span>
+
+                            <small>
+                                Masukkan perkiraan nilai nutrisi
+                            </small>
+
+                        </div>
+
+
+                        <!-- NUTRITION INPUTS -->
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="meal-calories">
+                                    Calories (kcal)
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="meal-calories"
+                                    min="0"
+                                    max="10000"
+                                    step="1"
+                                    placeholder="0"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="meal-protein">
+                                    Protein (g)
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="meal-protein"
+                                    min="0"
+                                    max="1000"
+                                    step="0.1"
+                                    placeholder="0"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="meal-carbs">
+                                    Carbs (g)
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="meal-carbs"
+                                    min="0"
+                                    max="1000"
+                                    step="0.1"
+                                    placeholder="0"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="meal-fat">
+                                    Fat (g)
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="meal-fat"
+                                    min="0"
+                                    max="1000"
+                                    step="0.1"
+                                    placeholder="0"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- SUBMIT -->
+                        <button
+                            type="submit"
+                            class="submit-meal"
+                        >
+                            <i data-lucide="plus"></i>
+                            Add to food journal
+                        </button>
+
+                    </form>
+
+
+                    <!-- FORM DISCLAIMER -->
+                    <div class="form-note">
+
+                        <i data-lucide="info"></i>
+
+                        <span>
+                            Nilai nutrisi merupakan perkiraan yang
+                            dimasukkan pengguna, bukan hasil pengukuran
+                            laboratorium.
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================
+                     FOOD HISTORY
+                ================================== -->
+
+                <div class="nutrition-history-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+
+                            <span class="section-kicker">
+                                YOUR DAILY RECORD
+                            </span>
+
+                            <h2>Food journal</h2>
+
+                        </div>
+
+                        <span class="meal-count" id="meal-count">
+                            0 meals
+                        </span>
+
+                    </div>
+
+
+                    <!-- HISTORY CONTENT -->
+                    <div class="meal-history" id="meal-history">
+
+                        <div class="empty-state">
+
+                            <div class="empty-icon">
+                                <i data-lucide="utensils"></i>
+                            </div>
+
+                            <strong>
+                                No meals recorded yet
+                            </strong>
+
+                            <p>
+                                Makanan yang kamu catat akan
+                                ditampilkan di sini.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+
+            <!-- =================================
+                 NUTRITION EDUCATION
+            ================================== -->
+
+            <section class="nutrition-tip">
+
+                <div class="tip-icon">
+                    <i data-lucide="sprout"></i>
+                </div>
+
+                <div>
+
+                    <strong>A little reminder</strong>
+
+                    <p>
+                        Nutrisi bukan tentang membatasi semua makanan.
+                        Keseimbangan, variasi, dan konsistensi adalah
+                        bagian penting dari pola makan yang sehat.
+                        Gunakan catatan ini untuk memahami kebiasaanmu,
+                        bukan untuk menghakimi diri sendiri.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="nutrition-footer">
+
+                © 2026 MYWELL. Your health, your rhythm.
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- =====================================
+     MOBILE BOTTOM NAVIGATION
+====================================== -->
+
+<nav class="mobile-nav" aria-label="Mobile navigation">
+
+    <a href="index.html" class="mobile-nav-link">
+        <i data-lucide="layout-dashboard"></i>
+        <span>Home</span>
+    </a>
+
+    <a
+        href="nutrition.html"
+        class="mobile-nav-link active"
+        aria-current="page"
+    >
+        <i data-lucide="apple"></i>
+        <span>Nutrition</span>
+    </a>
+
+    <a href="hydration.html" class="mobile-nav-link">
+        <i data-lucide="droplets"></i>
+        <span>Water</span>
+    </a>
+
+    <a href="activity.html" class="mobile-nav-link">
+        <i data-lucide="activity"></i>
+        <span>Activity</span>
+    </a>
+
+    <a href="companion.html" class="mobile-nav-link">
+        <i data-lucide="sparkles"></i>
+        <span>AI</span>
+    </a>
+
+</nav>
+
+
+<!-- SCRIPTS -->
+<script src="assets/js/app.js"></script>
+<script src="assets/js/nutrition.js"></script>
+
+</body>
+</html>

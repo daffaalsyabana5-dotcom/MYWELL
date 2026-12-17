@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f6f0">
+    <meta name="description" content="MYWELL — Your Personal Health Companion. Bangun kebiasaan sehat, pantau wellness, dan kenali kebutuhan tubuhmu.">
+
+    <title>MYWELL — Your Health, Your Rhythm</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- DESKTOP SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <!-- BRAND -->
+        <a href="index.html" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="leaf"></i>
+            </span>
+            <span>mywell<span class="brand-dot">.</span></span>
+        </a>
+
+        <!-- WORKSPACE NAVIGATION -->
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="nav-menu" aria-label="Workspace navigation">
+
+            <a href="index.html" class="nav-link active" aria-current="page">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Overview</span>
+            </a>
+
+            <a href="nutrition.html" class="nav-link">
+                <i data-lucide="apple"></i>
+                <span>Nutrition</span>
+            </a>
+
+            <a href="hydration.html" class="nav-link">
+                <i data-lucide="droplets"></i>
+                <span>Hydration</span>
+            </a>
+
+            <a href="sleep.html" class="nav-link">
+                <i data-lucide="moon"></i>
+                <span>Sleep</span>
+            </a>
+
+            <a href="activity.html" class="nav-link">
+                <i data-lucide="activity"></i>
+                <span>Activity</span>
+            </a>
+
+            <a href="mindfulness.html" class="nav-link">
+                <i data-lucide="brain"></i>
+                <span>Mindfulness</span>
+            </a>
+
+        </nav>
+
+        <!-- INTELLIGENCE NAVIGATION -->
+        <div class="sidebar-label intelligence-label">INTELLIGENCE</div>
+
+        <nav class="nav-menu" aria-label="Intelligence navigation">
+
+            <a href="companion.html" class="nav-link">
+                <i data-lucide="sparkles"></i>
+                <span>AI Companion</span>
+                <span class="new-tag">AI</span>
+            </a>
+
+            <a href="insights.html" class="nav-link">
+                <i data-lucide="chart-no-axes-combined"></i>
+                <span>Weekly Insights</span>
+            </a>
+
+        </nav>
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+
+            <a href="about.html" class="nav-link">
+                <i data-lucide="info"></i>
+                <span>About MYWELL</span>
+            </a>
+
+            <div class="sidebar-profile">
+                <div class="avatar">A</div>
+
+                <div class="profile-info">
+                    <strong>My Profile</strong>
+                    <span>Personal wellness</span>
+                </div>
+
+                <i data-lucide="more-horizontal"></i>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <!-- MOBILE BRAND -->
+            <div class="mobile-brand">
+                <span class="brand-icon">
+                    <i data-lucide="leaf"></i>
+                </span>
+
+                <strong>mywell<span class="brand-dot">.</span></strong>
+            </div>
+
+            <!-- BREADCRUMB -->
+            <div class="breadcrumb">
+                Workspace
+                <i data-lucide="chevron-right"></i>
+                Overview
+            </div>
+
+            <!-- TOPBAR ACTIONS -->
+            <div class="topbar-actions">
+
+                <div class="date-display">
+                    <i data-lucide="calendar-days"></i>
+                    <span id="current-date">Today</span>
+                </div>
+
+                <button
+                    class="icon-button notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                    title="Notifications"
+                >
+                    <i data-lucide="bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-avatar" aria-label="Profile avatar">A</div>
+
+            </div>
+
+        </header>
+
+        <!-- DASHBOARD -->
+        <div class="dashboard-container">
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome-section">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        YOUR PERSONAL WELLNESS SPACE
+                    </div>
+
+                    <h1>Good day, <span>there.</span></h1>
+
+                    <p>
+                        Setiap langkah kecil hari ini adalah investasi
+                        untuk hidup yang lebih sehat.
+                    </p>
+
+                </div>
+
+                <div class="welcome-date">
+                    <span>YOUR WELLNESS JOURNEY</span>
+                    <strong id="welcome-date">Today</strong>
+                </div>
+
+            </section>
+
+            <!-- AI INSIGHT BANNER -->
+            <section class="ai-banner">
+
+                <div class="ai-banner-content">
+
+                    <div class="ai-label">
+                        <i data-lucide="sparkles"></i>
+                        MYWELL INTELLIGENCE
+                    </div>
+
+                    <h2>
+                        Your wellbeing,<br>
+                        one step at a time.
+                    </h2>
+
+                    <p>
+                        Kenali kebiasaanmu, pahami kebutuhan tubuhmu,
+                        dan bangun rutinitas sehat mulai dari hari ini.
+                    </p>
+
+                    <a href="companion.html" class="ai-button">
+                        Chat with AI Companion
+                        <i data-lucide="arrow-up-right"></i>
+                    </a>
+
+                </div>
+
+                <!-- DECORATIVE ELEMENT -->
+                <div class="ai-decoration" aria-hidden="true">
+
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="orbit orbit-three"></div>
+
+                    <div class="ai-center">
+                        <i data-lucide="sprout"></i>
+                    </div>
+
+                    <span class="decoration-dot dot-one"></span>
+                    <span class="decoration-dot dot-two"></span>
+                    <span class="decoration-dot dot-three"></span>
+
+                </div>
+
+            </section>
+
+            <!-- DAILY OVERVIEW HEADER -->
+            <section class="section-heading">
+
+                <div>
+                    <span class="section-kicker">YOUR DAILY OVERVIEW</span>
+                    <h2>Today's wellness</h2>
+                </div>
+
+                <span class="live-indicator">
+                    <span></span>
+                    Personal log
+                </span>
+
+            </section>
+
+            <!-- HEALTH OVERVIEW CARDS -->
+            <section class="health-grid">
+
+                <!-- NUTRITION CARD -->
+                <a href="nutrition.html" class="health-card nutrition-card">
+
+                    <div class="card-top">
+
+                        <div class="card-icon">
+                            <i data-lucide="apple"></i>
+                        </div>
+
+                        <i data-lucide="arrow-up-right" class="card-arrow"></i>
+
+                    </div>
+
+                    <span class="card-label">NUTRITION</span>
+
+                    <h3>Food intake</h3>
+
+                    <div class="card-value">
+                        <strong id="nutrition-value">0</strong>
+                        <span>meals</span>
+                    </div>
+
+                    <div class="card-footer">
+
+                        <span>Jumlah makanan yang dicatat hari ini</span>
+
+                        <div class="mini-track">
+                            <span style="width: 0%"></span>
+                        </div>
+
+                    </div>
+
+                </a>
+
+                <!-- HYDRATION CARD -->
+                <a href="hydration.html" class="health-card hydration-card">
+
+                    <div class="card-top">
+
+                        <div class="card-icon">
+                            <i data-lucide="droplets"></i>
+                        </div>
+
+                        <i data-lucide="arrow-up-right" class="card-arrow"></i>
+
+                    </div>
+
+                    <span class="card-label">HYDRATION</span>
+
+                    <h3>Water intake</h3>
+
+                    <div class="card-value">
+                        <strong id="water-value">0</strong>
+                        <span>ml</span>
+                    </div>
+
+                    <div class="card-footer">
+
+                        <span id="water-progress-text">
+                            Catatan konsumsi air harian
+                        </span>
+
+                        <div class="mini-track">
+                            <span id="water-progress" style="width: 0%"></span>
+                        </div>
+
+                    </div>
+
+                </a>
+
+                <!-- SLEEP CARD -->
+                <a href="sleep.html" class="health-card sleep-card">
+
+                    <div class="card-top">
+
+                        <div class="card-icon">
+                            <i data-lucide="moon"></i>
+                        </div>
+
+                        <i data-lucide="arrow-up-right" class="card-arrow"></i>
+
+                    </div>
+
+                    <span class="card-label">SLEEP</span>
+
+                    <h3>Rest duration</h3>
+
+                    <div class="card-value">
+                        <strong id="sleep-value">—</strong>
+                        <span>hours</span>
+                    </div>
+
+                    <div class="card-footer">
+
+                        <span>Durasi tidur terakhir yang dicatat</span>
+
+                        <div class="mini-track">
+                            <span id="sleep-progress" style="width: 0%"></span>
+                        </div>
+
+                    </div>
+
+                </a>
+
+                <!-- ACTIVITY CARD -->
+                <a href="activity.html" class="health-card activity-card">
+
+                    <div class="card-top">
+
+                        <div class="card-icon">
+                            <i data-lucide="activity"></i>
+                        </div>
+
+                        <i data-lucide="arrow-up-right" class="card-arrow"></i>
+
+                    </div>
+
+                    <span class="card-label">ACTIVITY</span>
+
+                    <h3>Active time</h3>
+
+                    <div class="card-value">
+                        <strong id="activity-value">0</strong>
+                        <span>min</span>
+                    </div>
+
+                    <div class="card-footer">
+
+                        <span>Total aktivitas yang dicatat hari ini</span>
+
+                        <div class="mini-track">
+                            <span id="activity-progress" style="width: 0%"></span>
+                        </div>
+
+                    </div>
+
+                </a>
+
+            </section>
+
+            <!-- LOWER GRID -->
+            <section class="lower-grid">
+
+                <!-- WEEKLY ACTIVITY PANEL -->
+                <div class="panel weekly-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-kicker">YOUR CONSISTENCY</span>
+                            <h2>Weekly activity</h2>
+                        </div>
+
+                        <a href="insights.html" class="text-link">
+                            View insights
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+                    <!-- WEEKLY SUMMARY -->
+                    <div class="weekly-summary">
+
+                        <div>
+                            <strong id="weekly-total">0 min</strong>
+                            <span>Total aktivitas yang tercatat</span>
+                        </div>
+
+                        <span class="weekly-badge">Last 7 days</span>
+
+                    </div>
+
+                    <!-- ACTIVITY CHART -->
+                    <div class="chart-container">
+
+                        <div class="chart-y-labels">
+                            <span>60</span>
+                            <span>40</span>
+                            <span>20</span>
+                            <span>0</span>
+                        </div>
+
+                        <div class="chart-area">
+
+                            <div class="chart-grid-lines">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="chart-bars" id="weekly-chart">
+                                <!-- Chart rendered by dashboard.js -->
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- QUICK ACTIONS PANEL -->
+                <div class="panel quick-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-kicker">GET STARTED</span>
+                            <h2>Quick actions</h2>
+                        </div>
+
+                    </div>
+
+                    <div class="quick-actions">
+
+                        <!-- LOG MEAL -->
+                        <a href="nutrition.html" class="quick-action">
+
+                            <span class="quick-icon quick-orange">
+                                <i data-lucide="utensils"></i>
+                            </span>
+
+                            <span>
+                                <strong>Log your meal</strong>
+                                <small>Catat makanan yang kamu konsumsi</small>
+                            </span>
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </a>
+
+                        <!-- TRACK HYDRATION -->
+                        <a href="hydration.html" class="quick-action">
+
+                            <span class="quick-icon quick-blue">
+                                <i data-lucide="glass-water"></i>
+                            </span>
+
+                            <span>
+                                <strong>Track hydration</strong>
+                                <small>Pantau konsumsi air harianmu</small>
+                            </span>
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </a>
+
+                        <!-- DAILY CHECK-IN -->
+                        <a href="mindfulness.html" class="quick-action">
+
+                            <span class="quick-icon quick-purple">
+                                <i data-lucide="heart"></i>
+                            </span>
+
+                            <span>
+                                <strong>Daily check-in</strong>
+                                <small>Bagaimana perasaanmu hari ini?</small>
+                            </span>
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </a>
+
+                        <!-- AI COMPANION -->
+                        <a href="companion.html" class="quick-action">
+
+                            <span class="quick-icon quick-green">
+                                <i data-lucide="sparkles"></i>
+                            </span>
+
+                            <span>
+                                <strong>Ask AI Companion</strong>
+                                <small>Dapatkan insight seputar wellness</small>
+                            </span>
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+
+                <span>
+                    © 2026 MYWELL. Your health, your rhythm.
+                </span>
+
+                <span>
+                    Dibangun untuk hidup yang lebih sehat
+                    <i data-lucide="heart"></i>
+                </span>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- MOBILE BOTTOM NAVIGATION -->
+<nav class="mobile-nav" aria-label="Mobile navigation">
+
+    <a href="index.html" class="mobile-nav-link active" aria-current="page">
+        <i data-lucide="layout-dashboard"></i>
+        <span>Home</span>
+    </a>
+
+    <a href="nutrition.html" class="mobile-nav-link">
+        <i data-lucide="apple"></i>
+        <span>Nutrition</span>
+    </a>
+
+    <a href="hydration.html" class="mobile-nav-link">
+        <i data-lucide="droplets"></i>
+        <span>Water</span>
+    </a>
+
+    <a href="activity.html" class="mobile-nav-link">
+        <i data-lucide="activity"></i>
+        <span>Activity</span>
+    </a>
+
+    <a href="companion.html" class="mobile-nav-link">
+        <i data-lucide="sparkles"></i>
+        <span>AI</span>
+    </a>
+
+</nav>
+
+<!-- SCRIPTS -->
+<script src="assets/js/app.js"></script>
+<script src="assets/js/dashboard.js"></script>
+
+</body>
+</html>
