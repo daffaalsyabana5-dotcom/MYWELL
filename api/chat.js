@@ -214,7 +214,10 @@ export default async function handler(req, res) {
             ...validMessages
           ],
           temperature: 0.7,
-          max_tokens: 2000
+          max_tokens: 4000,
+          reasoning: {
+            effort: "low"
+          }
         })
       }
     );
