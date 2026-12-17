@@ -213,14 +213,22 @@ export default async function handler(req, res) {
             },
             ...validMessages
           ],
-          temperature: 0.75,
-          max_tokens: 1000
+          temperature: 0.7,
+          max_tokens: 2000
         })
       }
     );
 
     const result = await response.json();
+    const choice = result.choices?.[0];
 
+    console.log("AI RESPONSE DEBUG:", {
+        finish_reason: choice?.finish_reason,
+        usage: result.usage,
+        model: result.model,
+        reply_length: choice?.message?.content?.length
+      });
+      
     if (!response.ok) {
       console.error(
         "OpenRouter:",
